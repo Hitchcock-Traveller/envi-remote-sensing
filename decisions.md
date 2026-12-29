@@ -34,3 +34,11 @@
 - **评估证据 (evaluation evidence)**: 改动仅文档/测试/registry 说明；重跑 `pytest -q` 与 ruff 全过；证据刷新在 `references/evidence/`。
 - **结果 (result)**: SKILL.md Step 4 补 `recompute_count > 0` 与补数同步 status 说明；`evidence-verification.md` §10 与 README 补新字段；`tests/test_envi_io.py` 增带点无后缀 `.HDR` 用例；registry E06-5/E06-6 注记收紧（156 标推算、补数同步 status/test）；`experiment-06-topics.md` 同步。
 - **source**: `references/evidence/oracle-rereview.md`、`references/evidence/momus-rereview.md`。
+
+## 2026-12-29 · 定位澄清（Hitchcock）：侧边辅助，不代人完成全流程
+
+- **诊断 (diagnosis)**: Hitchcock 明确：本 skill 定位是辅助相关专业研究人员/同学自己完成 ENVI 全流程的侧边助手，而不是替他们完成全流程，主体是研究者/学生本人；不做 computer-use 端到端实测。
+- **候选修订 (candidates considered)**: A. 只口头确认不改文档；B. 在 SKILL.md 与 README.md 加入显式“定位（Positioning）”段落，并把“不代做/不无人值守”写入边界。选 B。
+- **评估证据 (evaluation evidence)**: 仅文档改动；`pytest -q` 仍 86 passed（test_skill_docs 校验 SKILL.md ≤250 行与引用文件存在）。
+- **结果 (result)**: `SKILL.md` 顶部新增「定位（Positioning）」；`README.md` 开头新增「定位」；不改变任何行为、recipe 或验证逻辑。
+- **source**: Hitchcock 2026-12-29 指示。
