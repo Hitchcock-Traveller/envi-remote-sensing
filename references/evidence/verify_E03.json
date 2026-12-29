@@ -1,0 +1,42 @@
+{
+  "id": "E03",
+  "verdict": "PASS",
+  "mode": "data",
+  "verification_scope": "full",
+  "data_checked": true,
+  "data_verdict": "PASS",
+  "recompute_count": 0,
+  "checks": [
+    {
+      "name": "source:S03",
+      "status": "PASS",
+      "detail": "sha256=134a0de71bbb00cf1b4d3ad2d1c34882980d17b39b14c1dd6ae9bd935cfc781e",
+      "metrics": {}
+    },
+    {
+      "name": "source:S14",
+      "status": "PASS",
+      "detail": "sha256=12e07e58cd106336f48bb073e7a0ab4e70021cb76528b789a4d85bdd33e2361e",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 3/6-参数文件与植被覆盖度估算/植被覆盖度.dat",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 3/7-结果处理与制图/植被覆盖度_异常值处理.dat",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 3/7-结果处理与制图/植被覆盖度制图.pdf",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    }
+  ],
+  "unresolved": []
+}

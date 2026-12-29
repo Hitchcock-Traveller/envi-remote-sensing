@@ -1,0 +1,48 @@
+{
+  "id": "E06-2",
+  "verdict": "PASS",
+  "mode": "data",
+  "verification_scope": "full",
+  "data_checked": true,
+  "data_verdict": "PASS",
+  "recompute_count": 0,
+  "checks": [
+    {
+      "name": "source:S07",
+      "status": "PASS",
+      "detail": "sha256=1e82e354273d4d7c7e5eba2033517f3cebe487ed0528598bfd13e4a289b90d42",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 6/专题2-地表温度反演/3-FLAASH大气校正/LC81230322013276_ref.dat",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 6/专题2-地表温度反演/4-地表温度反演/LST.dat",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 6/专题2-地表温度反演/5-结果统计与分析/LST_统计.txt",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 6/专题2-地表温度反演/6-结果制图与导出/LST分类.dat",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 6/专题2-地表温度反演/6-结果制图与导出/实验六_LST分类图.pdf",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    }
+  ],
+  "unresolved": []
+}

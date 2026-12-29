@@ -1,0 +1,60 @@
+{
+  "id": "E04",
+  "verdict": "PASS",
+  "mode": "data",
+  "verification_scope": "full",
+  "data_checked": true,
+  "data_verdict": "PASS",
+  "recompute_count": 0,
+  "checks": [
+    {
+      "name": "source:S04",
+      "status": "PASS",
+      "detail": "sha256=d999c8d7d6146a445631cd3936ab6d5b05cd6e92e30b6502154355a25165ce66",
+      "metrics": {}
+    },
+    {
+      "name": "source:S14",
+      "status": "PASS",
+      "detail": "sha256=12e07e58cd106336f48bb073e7a0ab4e70021cb76528b789a4d85bdd33e2361e",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 4/5-结果后处理_导出与统计报告/nvis_sub1_hsi_cem_target",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 4/5-结果后处理_导出与统计报告/nvis_sub1_hsi_ace_target",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 4/5-结果后处理_导出与统计报告/nvis_sub1_hsi_mtmf_target",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 4/6-多算法联合判定_扩展/nvis_consensus_ge2.dat",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 4/7-SAM目标探测_BandMax向导/sandiego_sam_sam_class",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 4/7-SAM目标探测_BandMax向导/sandiego_sam_sam_rule",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    }
+  ],
+  "unresolved": []
+}

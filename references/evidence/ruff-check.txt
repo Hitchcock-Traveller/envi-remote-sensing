@@ -1,0 +1,7 @@
+CMD: C:\Users\rog\.local\bin\ruff.exe check scripts tests
+RC: 0
+--- STDOUT ---
+All checks passed!
+
+--- STDERR ---
+

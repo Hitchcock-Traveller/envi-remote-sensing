@@ -1,0 +1,42 @@
+{
+  "id": "E02",
+  "verdict": "PASS",
+  "mode": "data",
+  "verification_scope": "full",
+  "data_checked": true,
+  "data_verdict": "PASS",
+  "recompute_count": 0,
+  "checks": [
+    {
+      "name": "source:S02",
+      "status": "PASS",
+      "detail": "sha256=02e9a26971cdc3c0daaae238ca25211435ccfef655670ad90fde027245b4ff9a",
+      "metrics": {}
+    },
+    {
+      "name": "source:S14",
+      "status": "PASS",
+      "detail": "sha256=12e07e58cd106336f48bb073e7a0ab4e70021cb76528b789a4d85bdd33e2361e",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 2/7-生态指数计算结果/RSEI.dat",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 2/7-生态指数计算结果/RSEI_背景处理.dat",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 2/7-生态指数计算结果/RSEI_制图.pdf",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    }
+  ],
+  "unresolved": []
+}

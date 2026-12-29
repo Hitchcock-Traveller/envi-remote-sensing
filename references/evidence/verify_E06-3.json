@@ -1,0 +1,83 @@
+{
+  "id": "E06-3",
+  "verdict": "PASS",
+  "mode": "data",
+  "verification_scope": "full",
+  "data_checked": true,
+  "data_verdict": "PASS",
+  "recompute_count": 2,
+  "checks": [
+    {
+      "name": "source:S08",
+      "status": "PASS",
+      "detail": "sha256=6c017fa5c5425a4c10c32b96916157c2abbcd363ac9e5e1f7405f7e0cd3cf7aa",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 6/专题3-水体提取/2-水体指数计算/NDWI.dat",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 6/专题3-水体提取/3-阈值分析与水体提取/TM5水体掩膜.dat",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 6/专题3-水体提取/5-结果制图与导出/TM5水体分类.dat",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 6/专题3-水体提取/5-结果制图与导出/实验六_水体分类图.pdf",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "NDWI Band2/Band4复算",
+      "status": "PASS",
+      "detail": "recompute matches expectations",
+      "metrics": {
+        "max_abs_diff": 0.0,
+        "mismatch_count": 0,
+        "non_finite_mismatch": 0,
+        "nan_count": 46082,
+        "finite_count": 2748054,
+        "min": -0.269461065530777,
+        "max": 0.7142857313156128,
+        "mean": 0.2632513870322003,
+        "value_counts": []
+      }
+    },
+    {
+      "name": "TM5水体掩膜复算",
+      "status": "PASS",
+      "detail": "recompute matches expectations",
+      "metrics": {
+        "max_abs_diff": 0.0,
+        "mismatch_count": 0,
+        "non_finite_mismatch": 0,
+        "nan_count": 0,
+        "finite_count": 2794136,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.32011648681381294,
+        "value_counts": [
+          {
+            "value": 1.0,
+            "count": 894449
+          },
+          {
+            "value": 0.0,
+            "count": 1899687
+          }
+        ]
+      }
+    }
+  ],
+  "unresolved": []
+}

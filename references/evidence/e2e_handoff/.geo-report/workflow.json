@@ -1,0 +1,168 @@
+{
+  "schema": "geo-practicum-workflow-state",
+  "schema_version": 1,
+  "workflow_version": "1.0.0",
+  "workflow_sha256": "84526b98cf09da817edcb8d8bd16d59e76d75bd10f68488ef80c3eda65160fe8",
+  "mode": "DRAFT",
+  "report_dir": "C:\\Users\\rog\\.config\\opencode\\skills\\envi-remote-sensing\\references\\evidence\\e2e_handoff",
+  "report_path": "C:\\Users\\rog\\.config\\opencode\\skills\\envi-remote-sensing\\references\\evidence\\e2e_handoff\\report.docx",
+  "template_path": "D:\\遥感基础技能集训实习_2026~2027第一学期\\基础实习\\模板.docx",
+  "template_sha256": "61bc5774624f90ea9ba3a6f003763ef601745208748acd3c142d49a67da9962a",
+  "profile": {
+    "domain": "",
+    "software": [],
+    "data_types": [],
+    "template_path": "D:\\遥感基础技能集训实习_2026~2027第一学期\\基础实习\\模板.docx",
+    "required_headings": null,
+    "summary_heading": null,
+    "summary_paragraphs": null,
+    "summary_min_cjk": null,
+    "summary_max_cjk": null,
+    "min_total_cjk": null,
+    "max_total_cjk": null,
+    "banned_literals": null,
+    "check_figure_numbers": null,
+    "check_ai_references": null,
+    "student_name": null,
+    "require_blank_around_headings": null,
+    "summary_must_be_last": true,
+    "check_heading_style": true,
+    "check_image_width": true,
+    "allowed_image_widths_emu": null,
+    "image_width_tolerance_emu": 0,
+    "body_font_pt": null,
+    "min_numbered_paragraphs": null,
+    "min_figures": null,
+    "filename_regex": null,
+    "toc_mode": null,
+    "render_roles": [
+      "cover",
+      "toc",
+      "figure_page",
+      "last_page"
+    ],
+    "delivery_count": 1,
+    "layout_pending_confirmation": false,
+    "merge_items": []
+  },
+  "evidence": [
+    {
+      "path": "C:\\Users\\rog\\.config\\opencode\\skills\\envi-remote-sensing\\references\\evidence\\verify_E06-6.json",
+      "sha256": "d9a0467a9b0653644a0e66ef995d8520f325f9578f732246abb63aacd5597bfb",
+      "kind": "input",
+      "note": "",
+      "recorded_at": "2026-12-29T14:42:03.852311+00:00"
+    }
+  ],
+  "human_evidence": [],
+  "deliverables": [],
+  "unverified_final_claims": [],
+  "warnings_review_note": "",
+  "merge_sources": [],
+  "acceptance_evidence": [],
+  "frozen": null,
+  "current_stage": "INTAKE_CONTRACT",
+  "stages": {
+    "INTAKE_CONTRACT": {
+      "status": "pending",
+      "artifacts": {},
+      "evidence": [],
+      "reason": "",
+      "completed_at": null,
+      "updated_at": null,
+      "last_error": ""
+    },
+    "EVIDENCE_LEDGER": {
+      "status": "pending",
+      "artifacts": {},
+      "evidence": [],
+      "reason": "",
+      "completed_at": null,
+      "updated_at": null,
+      "last_error": ""
+    },
+    "TEMPLATE_BASELINE": {
+      "status": "pending",
+      "artifacts": {},
+      "evidence": [],
+      "reason": "",
+      "completed_at": null,
+      "updated_at": null,
+      "last_error": ""
+    },
+    "BODY_READY": {
+      "status": "pending",
+      "artifacts": {},
+      "evidence": [],
+      "reason": "",
+      "completed_at": null,
+      "updated_at": null,
+      "last_error": ""
+    },
+    "DENSITY_FACT_REVISION": {
+      "status": "pending",
+      "artifacts": {},
+      "evidence": [],
+      "reason": "",
+      "completed_at": null,
+      "updated_at": null,
+      "last_error": ""
+    },
+    "REVIEW_ADJUDICATION": {
+      "status": "pending",
+      "artifacts": {},
+      "evidence": [],
+      "reason": "",
+      "completed_at": null,
+      "updated_at": null,
+      "last_error": ""
+    },
+    "SUMMARY_FROZEN": {
+      "status": "pending",
+      "artifacts": {},
+      "evidence": [],
+      "reason": "",
+      "completed_at": null,
+      "updated_at": null,
+      "last_error": ""
+    },
+    "DOCX_AUDIT": {
+      "status": "pending",
+      "artifacts": {},
+      "evidence": [],
+      "reason": "",
+      "completed_at": null,
+      "updated_at": null,
+      "last_error": ""
+    },
+    "VISUAL_PAGE_VERIFY": {
+      "status": "pending",
+      "artifacts": {},
+      "evidence": [],
+      "reason": "",
+      "completed_at": null,
+      "updated_at": null,
+      "last_error": ""
+    },
+    "DELIVERED": {
+      "status": "pending",
+      "artifacts": {},
+      "evidence": [],
+      "reason": "",
+      "completed_at": null,
+      "updated_at": null,
+      "last_error": ""
+    }
+  },
+  "baseline": {},
+  "delivery_verdict": null,
+  "events": [
+    {
+      "event": "init",
+      "detail": "DRAFT",
+      "at": "2026-12-29T14:42:03.837937+00:00"
+    }
+  ],
+  "created_at": "2026-12-29T14:42:03.837937+00:00",
+  "updated_at": "2026-12-29T14:42:03.852311+00:00"
+}

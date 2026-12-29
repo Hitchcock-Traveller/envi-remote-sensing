@@ -1,0 +1,79 @@
+{
+  "id": "E05",
+  "verdict": "PASS",
+  "mode": "data",
+  "verification_scope": "full",
+  "data_checked": true,
+  "data_verdict": "PASS",
+  "recompute_count": 1,
+  "checks": [
+    {
+      "name": "source:S05",
+      "status": "PASS",
+      "detail": "sha256=08af2975920b4d5fd7d7e769f2db6ddb708f5826946d842a4f0f1f66246d48d2",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 5/0-原始数据/第五章/决策树.txt",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 5/4-执行决策树_分类计算/决策树分类结果.dat",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 5/5-分类结果查看与统计/分类统计.txt",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 5/6-结果制图与导出/决策树分类图.pdf",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "五条专家规则复算",
+      "status": "PASS",
+      "detail": "recompute matches expectations",
+      "metrics": {
+        "max_abs_diff": 0.0,
+        "mismatch_count": 0,
+        "non_finite_mismatch": 0,
+        "nan_count": 0,
+        "finite_count": 258731,
+        "min": 2.0,
+        "max": 6.0,
+        "mean": 3.731300076140857,
+        "value_counts": [
+          {
+            "value": 2,
+            "count": 45017
+          },
+          {
+            "value": 3,
+            "count": 15037
+          },
+          {
+            "value": 4,
+            "count": 174176
+          },
+          {
+            "value": 5,
+            "count": 13452
+          },
+          {
+            "value": 6,
+            "count": 11049
+          }
+        ]
+      }
+    }
+  ],
+  "unresolved": []
+}

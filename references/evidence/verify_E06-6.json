@@ -1,0 +1,63 @@
+{
+  "id": "E06-6",
+  "verdict": "PASS",
+  "mode": "data",
+  "verification_scope": "full",
+  "data_checked": true,
+  "data_verdict": "PASS",
+  "recompute_count": 1,
+  "checks": [
+    {
+      "name": "source:S12",
+      "status": "PASS",
+      "detail": "sha256=7be29a92f281a3c7bdc27039046401e6b3797febf519b18e8dec897d6b3f2d06",
+      "metrics": {}
+    },
+    {
+      "name": "source:S06",
+      "status": "PASS",
+      "detail": "sha256=af41cfed112d358289fc04961aa54d33c5c6c62a195dee74990e6d7f27e59452",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 6/专题1-植被提取与分析/0-原始数据/植被提取与分析/fvc计算/NDVI19991123",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 6/专题6-NDVI去除异常值/0-原始数据/ndvi去除异常值/NDVI去除异常值",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 6/专题6-NDVI去除异常值/2-波段运算去除异常值/NDVI去除异常值_gt1为0.8.dat",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "NDVI三段规则复算",
+      "status": "PASS",
+      "detail": "recompute matches expectations",
+      "metrics": {
+        "max_abs_diff": 0.0,
+        "mismatch_count": 0,
+        "non_finite_mismatch": 0,
+        "nan_count": 0,
+        "finite_count": 881432,
+        "min": -0.35684648156166077,
+        "max": 1.0,
+        "mean": 0.41142196994458274,
+        "value_counts": [
+          {
+            "value": 0.8,
+            "count": 1732
+          }
+        ]
+      }
+    }
+  ],
+  "unresolved": []
+}

@@ -1,0 +1,13 @@
+INIT rc=0
+INIT_OK mode=DRAFT stage=INTAKE_CONTRACT state=C:\Users\rog\.config\opencode\skills\envi-remote-sensing\references\evidence\e2e_handoff\.geo-report\workflow.json
+
+RESUME rc=0
+当前阶段: INTAKE_CONTRACT (1/10) | 模式: DRAFT
+漂移: 无
+下一步唯一动作: 执行当前阶段工作备齐产物后 advance
+禁越闸门: 模式/模板/规矩锁定门(强制); 十阶段全强制禁跳级/n/a
+必需产物: intake_record
+
+VERIFY rc=0
+VERIFY_OK
+

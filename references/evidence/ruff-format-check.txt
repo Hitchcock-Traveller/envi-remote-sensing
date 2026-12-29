@@ -1,0 +1,7 @@
+CMD: C:\Users\rog\.local\bin\ruff.exe format --check scripts tests
+RC: 0
+--- STDOUT ---
+14 files already formatted
+
+--- STDERR ---
+

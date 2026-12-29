@@ -1,0 +1,69 @@
+{
+  "generated_at": "2026-12-29T14:15:50.008535+00:00",
+  "command": "python C:\\Users\\rog\\AppData\\Local\\Temp\\opencode\\envi_boundary_check.py",
+  "baseline_source": "2026-12-29 交接基线（上一窗口实测的 11 份报告 SHA256 + 验收记录 作者元数据修改-20261229.md 的模板 SHA256 61bc5774…）",
+  "baseline_count": 12,
+  "all_match": true,
+  "items": {
+    "Experiment 1\\实验一实习报告.docx": {
+      "exists": true,
+      "sha256": "ccc7f0f1bfeee3965c076d34e24f8aa1ca570a76a0b16594334dc99c7cfe2979",
+      "matches": true
+    },
+    "Experiment 2\\报告稿\\实验二实验报告.docx": {
+      "exists": true,
+      "sha256": "28c94bfa33372f445cd7a347ae362c3307b164d3f02ad6820f2da0b70d63620e",
+      "matches": true
+    },
+    "Experiment 3\\报告稿\\实验三实验报告.docx": {
+      "exists": true,
+      "sha256": "f31197f0e13120cf4e556b3b60d8df028b6fc88b6c2fba509e14078eed77a73b",
+      "matches": true
+    },
+    "Experiment 4\\报告稿\\实验四实验报告.docx": {
+      "exists": true,
+      "sha256": "6cf163832c747b680b480032941a1d64914e2f1028fb54fa4985f21955d2a221",
+      "matches": true
+    },
+    "Experiment 5\\报告稿\\实验五实验报告.docx": {
+      "exists": true,
+      "sha256": "bf9cb13302f60d8a0b7d0bab292f9a2710e3e76120b54a13ab698d4cc358f81e",
+      "matches": true
+    },
+    "Experiment 6\\专题1-植被提取与分析\\报告稿\\实验六专题6-1-植被提取与分析报告.docx": {
+      "exists": true,
+      "sha256": "80bccecdfe2dcb4ce4c98f37decebf0a0155f3e5af149ca5e35e3c0ef2441aff",
+      "matches": true
+    },
+    "Experiment 6\\专题2-地表温度反演\\报告稿\\实验六专题6-2-地表温度反演报告.docx": {
+      "exists": true,
+      "sha256": "deecea3024aa5df5c91fad4c63dbb1fdb1f584341c1b33dab8bf3b1e7227ea5d",
+      "matches": true
+    },
+    "Experiment 6\\专题3-水体提取\\报告稿\\实验六专题6-3-水体提取报告.docx": {
+      "exists": true,
+      "sha256": "398fbc1f49dd41f78f8515640b8de07fe7e87c3a043cdf49e742e462677729df",
+      "matches": true
+    },
+    "Experiment 6\\专题4-阴影检测\\报告稿\\实验六专题6-4-阴影检测报告.docx": {
+      "exists": true,
+      "sha256": "058eba4771fdbc95d3e6c2e2fba0579eb56c30497a0a747d281cd3347b8765bc",
+      "matches": true
+    },
+    "Experiment 6\\专题5-气溶胶反演\\报告稿\\实验六专题6-5-气溶胶反演报告.docx": {
+      "exists": true,
+      "sha256": "2213b475813cee1c3d026b758dc494ffa6d0c287278dc1414d4fd8e2bf50f239",
+      "matches": true
+    },
+    "Experiment 6\\专题6-NDVI去除异常值\\报告稿\\实验六专题6-6-NDVI去除异常值报告.docx": {
+      "exists": true,
+      "sha256": "51f5052aa14a4a2adcfeb6191bc6a7fc5aae5dee81b482cef66e3bf4af5a6323",
+      "matches": true
+    },
+    "模板.docx": {
+      "exists": true,
+      "sha256": "61bc5774624f90ea9ba3a6f003763ef601745208748acd3c142d49a67da9962a",
+      "matches": true
+    }
+  }
+}

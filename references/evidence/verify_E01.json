@@ -1,0 +1,36 @@
+{
+  "id": "E01",
+  "verdict": "PASS",
+  "mode": "data",
+  "verification_scope": "full",
+  "data_checked": true,
+  "data_verdict": "PASS",
+  "recompute_count": 0,
+  "checks": [
+    {
+      "name": "source:S01",
+      "status": "PASS",
+      "detail": "sha256=86c08a5c90bc4c76f8cf494762cbb38ec0d3c4b1d1425a8d4930a670e38d41c3",
+      "metrics": {}
+    },
+    {
+      "name": "source:S14",
+      "status": "PASS",
+      "detail": "sha256=12e07e58cd106336f48bb073e7a0ab4e70021cb76528b789a4d85bdd33e2361e",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 1/6-反演结果与验证/叶绿素反演结果.dat",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 1/7-结果制图/叶绿素反演结果制图.pdf",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    }
+  ],
+  "unresolved": []
+}

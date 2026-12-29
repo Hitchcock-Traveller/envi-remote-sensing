@@ -1,0 +1,1947 @@
+{
+  "schema_version": "envi-recipes.v1",
+  "skill": "envi-remote-sensing",
+  "created": "2026-12-29",
+  "data_root": "D:\\遥感基础技能集训实习_2026~2027第一学期\\基础实习\\Full Process",
+  "source_documents": [
+    {
+      "id": "S01",
+      "path": "D:\\遥感基础技能集训实习_2026~2027第一学期\\基础实习\\Full Process\\Experiment 1\\报告稿\\报告事实依据.md",
+      "sha256": "86c08a5c90bc4c76f8cf494762cbb38ec0d3c4b1d1425a8d4930a670e38d41c3",
+      "role": "实验一操作、参数、结果与异常事实底账"
+    },
+    {
+      "id": "S02",
+      "path": "D:\\遥感基础技能集训实习_2026~2027第一学期\\基础实习\\Full Process\\Experiment 2\\实验二成果清单.md",
+      "sha256": "02e9a26971cdc3c0daaae238ca25211435ccfef655670ad90fde027245b4ff9a",
+      "role": "实验二 RSEI 全流程与 numpy 核验"
+    },
+    {
+      "id": "S03",
+      "path": "D:\\遥感基础技能集训实习_2026~2027第一学期\\基础实习\\Full Process\\Experiment 3\\实验三成果清单.md",
+      "sha256": "134a0de71bbb00cf1b4d3ad2d1c34882980d17b39b14c1dd6ae9bd935cfc781e",
+      "role": "实验三像元二分 FVC 全流程与阈值证据"
+    },
+    {
+      "id": "S04",
+      "path": "D:\\遥感基础技能集训实习_2026~2027第一学期\\基础实习\\Full Process\\Experiment 4\\实验四成果清单.md",
+      "sha256": "d999c8d7d6146a445631cd3936ab6d5b05cd6e92e30b6502154355a25165ce66",
+      "role": "实验四目标探测、BandMax/SAM 与连通域核验"
+    },
+    {
+      "id": "S05",
+      "path": "D:\\遥感基础技能集训实习_2026~2027第一学期\\基础实习\\Full Process\\Experiment 5\\实验五成果清单.md",
+      "sha256": "08af2975920b4d5fd7d7e769f2db6ddb708f5826946d842a4f0f1f66246d48d2",
+      "role": "实验五决策树原文、分类结果与逐像元复算"
+    },
+    {
+      "id": "S06",
+      "path": "D:\\遥感基础技能集训实习_2026~2027第一学期\\基础实习\\Full Process\\Experiment 6\\专题1-植被提取与分析\\实验六成果清单.md",
+      "sha256": "af41cfed112d358289fc04961aa54d33c5c6c62a195dee74990e6d7f27e59452",
+      "role": "实验六专题1植被提取、FVC 与分类复算"
+    },
+    {
+      "id": "S07",
+      "path": "D:\\遥感基础技能集训实习_2026~2027第一学期\\基础实习\\Full Process\\Experiment 6\\专题2-地表温度反演\\实验六专题2成果清单.md",
+      "sha256": "1e82e354273d4d7c7e5eba2033517f3cebe487ed0528598bfd13e4a289b90d42",
+      "role": "实验六专题2 Landsat LST 参数、替代估算与局限"
+    },
+    {
+      "id": "S08",
+      "path": "D:\\遥感基础技能集训实习_2026~2027第一学期\\基础实习\\Full Process\\Experiment 6\\专题3-水体提取\\实验六专题3成果清单.md",
+      "sha256": "6c017fa5c5425a4c10c32b96916157c2abbcd363ac9e5e1f7405f7e0cd3cf7aa",
+      "role": "实验六专题3 NDWI/TM5 水体提取与复算"
+    },
+    {
+      "id": "S09",
+      "path": "D:\\遥感基础技能集训实习_2026~2027第一学期\\基础实习\\Full Process\\Experiment 6\\专题4-阴影检测\\实验六专题4成果清单.md",
+      "sha256": "a2da301528c219bd69bcbf8154759f08df60cd136d428e80b5ebffe839d381d2",
+      "role": "实验六专题4 QuickBird 阴影阈值法与导出失败"
+    },
+    {
+      "id": "S10",
+      "path": "D:\\遥感基础技能集训实习_2026~2027第一学期\\基础实习\\Full Process\\Experiment 6\\专题5-气溶胶反演\\实验六专题5成果清单.md",
+      "sha256": "ed2741af97ddce40366c51485a9505cae3be30580aca15876d6726dc20bfc98a",
+      "role": "实验六专题5数据、扩展加载与失败结论"
+    },
+    {
+      "id": "S11",
+      "path": "D:\\遥感基础技能集训实习_2026~2027第一学期\\基础实习\\Full Process\\Experiment 6\\专题5-气溶胶反演\\4-结果统计与分析\\过程记录与失败分析.md",
+      "sha256": "0dbf79601839269e2c11e7d09ee1868fba15a5c3551afe7f1529cd481eb95ceb",
+      "role": "气溶胶缺数根因、报错逐字记录与补数条件"
+    },
+    {
+      "id": "S12",
+      "path": "D:\\遥感基础技能集训实习_2026~2027第一学期\\基础实习\\Full Process\\Experiment 6\\专题6-NDVI去除异常值\\实验六专题6成果清单.md",
+      "sha256": "7be29a92f281a3c7bdc27039046401e6b3797febf519b18e8dec897d6b3f2d06",
+      "role": "实验六专题6 NDVI 越界规则与参考逐像元核验"
+    },
+    {
+      "id": "S13",
+      "path": "D:\\遥感基础技能集训实习_2026~2027第一学期\\基础实习\\Full Process\\Experiment 1\\报告稿\\实验一报告优化全过程复盘.md",
+      "sha256": "c53865bf550677bb596ec5a7f7ad9be99d52d901c0f1c231090166a26e7c07f9",
+      "role": "证据底账、机械/人工验证边界与报告交接方法"
+    },
+    {
+      "id": "S14",
+      "path": "C:\\Users\\rog\\知识库\\04 - Permanent\\遥感与GIS\\ENVI5.7-踩坑实录-20261215.md",
+      "sha256": "12e07e58cd106336f48bb073e7a0ab4e70021cb76528b789a4d85bdd33e2361e",
+      "role": "ENVI 5.7 本机环境、稳定性、中文名称与协作红线"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "E01",
+      "experiment": "实验一",
+      "title": "HJ-1B 太湖叶绿素反演",
+      "status": "VERIFIED_COMPLETE",
+      "aliases": [
+        "叶绿素反演",
+        "chlorophyll",
+        "HJ-1B",
+        "HJ1B_CCD1",
+        "太湖叶绿素",
+        "水色遥感"
+      ],
+      "summary": "HJ-1B CCD1 经定标、配准、FLAASH、掩膜与比值建模得到太湖叶绿素结果并验证。",
+      "reference": "references/experiment-01-chlorophyll.md",
+      "inputs": [
+        {
+          "name": "HJ-1B 辐射定标结果",
+          "path": "Experiment 1/1-数据打开与辐射定标/HJ1B_CCD1_Rad.dat",
+          "notes": "15766×13991×4 float，BSQ，缩放0.1；S01"
+        },
+        {
+          "name": "配准前空间子集",
+          "path": "Experiment 1/2-几何校正（图像配准）/HJ1B_CCD1_Rad_sub2.dat",
+          "notes": "3506×3323 空间子集；S01"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "叶绿素反演结果",
+          "path": "Experiment 1/6-反演结果与验证/叶绿素反演结果.dat",
+          "notes": "模型反演输出；S01"
+        },
+        {
+          "name": "最终专题图",
+          "path": "Experiment 1/7-结果制图/叶绿素反演结果制图.pdf",
+          "notes": "GEO PDF；S01"
+        }
+      ],
+      "tools": [
+        "打开为",
+        "辐射定标",
+        "图像配准工作流程",
+        "转换存储顺序",
+        "FLAASH 大气校正",
+        "波段统计",
+        "曲线拟合工具",
+        "波段运算",
+        "GEO PDF"
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "打开并定标",
+          "detail": "文件→打开为→中国卫星→环境系列→HJ-1A1B；产品180174、HJ-1B CCD1、2009-10-06。定标缩放0.1，输出Float。",
+          "params": [
+            "产品=180174",
+            "缩放系数=0.1",
+            "输出=Float"
+          ]
+        },
+        {
+          "n": 2,
+          "title": "空间裁剪",
+          "detail": "列6639–10144、行9509–12831，得到3506×3323；界面输入从0起算，核对 hdr 的 x/y start。",
+          "params": [
+            "列=6639:10144",
+            "行=9509:12831"
+          ]
+        },
+        {
+          "n": 3,
+          "title": "图像配准并转 BIL",
+          "detail": "几何校正→图像配准→图像配准工作流程；自动生成40个连接点，多项式+双线性、30m、待校正图像全局范围。虚拟栅格另存后用转换存储顺序转 BIL。",
+          "params": [
+            "连接点=40",
+            "RMS=0.9396",
+            "最大误差=3.58",
+            "允许误差=5.00",
+            "重采样=双线性"
+          ]
+        },
+        {
+          "n": 4,
+          "title": "FLAASH 大气校正",
+          "detail": "传感器Unknown；高度650km、地面0.018km、中心31.3541N/120.1714E、Tropical、15.0、Scaled ISAACS、CO2 390ppmv、1130nm、High-Visibility Rural、反演Disabled、1.5km、Wavelength-dependent、能见度40km；不勾预览。",
+          "params": [
+            "传感器=Unknown",
+            "输入缩放=1",
+            "输出反射率缩放=10000",
+            "气溶胶反演=Disabled",
+            "传感器自动校准=否"
+          ]
+        },
+        {
+          "n": 5,
+          "title": "太湖掩膜与比值",
+          "detail": "文件→另存为→选择掩膜→taihu_vector.shp，不勾反转，忽略值-9999；比值 float(b4)/b3。先把-9999排除再统计，避免湖外比值1.0污染。",
+          "params": [
+            "反转掩膜=false",
+            "Data Ignore=-9999",
+            "表达式=float(b4)/b3"
+          ]
+        },
+        {
+          "n": 6,
+          "title": "拟合、反演与验证",
+          "detail": "38个反演点、20个验证点；输入表4列39行、起始行2、经度列3、纬度列2、实测值列4。模型 Y=0.0164+0.0519X，R²=0.7649；验证 Y=0.0034+0.9077X，R²=0.8986，RMSE=0.00346。",
+          "params": [
+            "反演点=38",
+            "验证点=20",
+            "模型=0.0164+0.0519X"
+          ]
+        },
+        {
+          "n": 7,
+          "title": "制图与导出",
+          "detail": "注记包括图例/颜色条/比例尺等；导出图像文件若报 OBJREF，改 GEO PDF，路径不含~。标题与外框为导出后补。",
+          "params": [
+            "GEO PDF路径~禁止"
+          ]
+        }
+      ],
+      "pitfalls": [
+        {
+          "symptom": "FLAASH 预览报 ENVIABORTABLE Dehydrate 后挂死",
+          "fix": "不勾预览直接运行；若卡死由用户结束进程并重填参数。",
+          "source": "S01/S14"
+        },
+        {
+          "symptom": "定标输出 BSQ 而 FLAASH 要 BIL/BIP",
+          "fix": "配准结果另存后用转换存储顺序；BIL是存储顺序而非另存格式。",
+          "source": "S01"
+        },
+        {
+          "symptom": "掩膜只留下湖外",
+          "fix": "选择 taihu_vector.shp 时不勾反转掩膜；用探针点复核湖内/湖外。",
+          "source": "S01/S14"
+        },
+        {
+          "symptom": "光谱曲线窗口空白",
+          "fix": "改数据统计→波段统计，空间裁剪40×40像元山林，使用统计窗自带曲线。",
+          "source": "S01/S14"
+        }
+      ],
+      "verification": {
+        "recompute": [],
+        "files_must_exist": [
+          "Experiment 1/6-反演结果与验证/叶绿素反演结果.dat",
+          "Experiment 1/7-结果制图/叶绿素反演结果制图.pdf"
+        ],
+        "files_must_be_absent": [],
+        "notes": "本卡使用文件存在性、S01 已记录的残差与 numpy 结果；残差范围-0.0068至+0.0093mg/L，验证斜率0.9077。本内容包未重跑大栅格。"
+      },
+      "caveats": [
+        "模型与数值只适用于本景、本掩膜与本批实测点，不外推其他湖泊。",
+        "空间裁剪行列和FLAASH参数不可移植到其他数据。"
+      ],
+      "source_documents": [
+        "S01",
+        "S14"
+      ]
+    },
+    {
+      "id": "E02",
+      "experiment": "实验二",
+      "title": "Sentinel-2/Landsat 8 遥感生态指数 RSEI",
+      "status": "VERIFIED_COMPLETE",
+      "aliases": [
+        "RSEI",
+        "遥感生态指数",
+        "自然生态环境监测",
+        "Sentinel-2生态",
+        "QUAC",
+        "主成分生态评价"
+      ],
+      "summary": "两景 Sentinel-2 镶嵌裁剪和 QUAC 后计算四因子，结合 Landsat 8 温度与 PCA 生成 RSEI。",
+      "reference": "references/experiment-02-rsei.md",
+      "inputs": [
+        {
+          "name": "Sentinel-2 T49SER 元数据",
+          "path": "Experiment 2/0-原始数据/T49SER/S2A_MSIL1C_20170428T030541_N0205_R075_T49SER_20170428T031351.SAFE/MTD_MSIL1C.xml",
+          "notes": "S2A L1C；S02"
+        },
+        {
+          "name": "Sentinel-2 T49SFR 元数据",
+          "path": "Experiment 2/0-原始数据/T49SFR/S2A_MSIL1C_20170428T030541_N0205_R075_T49SFR_20170428T031351.SAFE/MTD_MSIL1C.xml",
+          "notes": "S2A L1C；S02"
+        },
+        {
+          "name": "Landsat 8 MTL",
+          "path": "Experiment 2/0-原始数据/LC81240382017118LGN00/LC81240382017118LGN00_MTL.txt",
+          "notes": "温度因子输入；S02"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "RSEI",
+          "path": "Experiment 2/7-生态指数计算结果/RSEI.dat",
+          "notes": "float32，PC1方向已按载荷校正；S02"
+        },
+        {
+          "name": "RSEI背景处理",
+          "path": "Experiment 2/7-生态指数计算结果/RSEI_背景处理.dat",
+          "notes": "mask-PCA外=2；S02"
+        },
+        {
+          "name": "RSEI专题图",
+          "path": "Experiment 2/7-生态指数计算结果/RSEI_制图.pdf",
+          "notes": "仅可见图层导出；S02"
+        }
+      ],
+      "tools": [
+        "打开为",
+        "波段组合",
+        "无缝镶嵌",
+        "另存为",
+        "QUAC 快速大气校正",
+        "波段运算",
+        "Landsat LST",
+        "栅格重采样",
+        "波段统计",
+        "正向 PCA 变换",
+        "GEO PDF"
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "打开与层叠 Sentinel-2",
+          "detail": "文件→打开为→光学传感器→European Space Agency→Sentinel-2→MTD_MSIL1C.xml；每景10m与20m组各层叠，使用研究区.shp裁剪，Cubic Convolution，合成10波段。",
+          "params": [
+            "波段顺序=B2,B3,B4,B8,B5,B6,B7,B8A,B11,B12",
+            "重采样=Cubic Convolution"
+          ]
+        },
+        {
+          "n": 2,
+          "title": "无缝镶嵌与裁剪",
+          "detail": "Seamless Mosaic 输入part1/part2，不勾颜色校正、羽化无、Data Ignore=0、Nearest Neighbor；另存为+使用矢量裁剪+选择掩膜，不反转，忽略值0。",
+          "params": [
+            "颜色校正=false",
+            "羽化=无",
+            "重采样=Nearest Neighbor",
+            "忽略值=0"
+          ]
+        },
+        {
+          "n": 3,
+          "title": "QUAC与反射率",
+          "detail": "传感器Generic / Unknown Sensor；输出QUAC后 Band Math b1/10000.0 得float32反射率。",
+          "params": [
+            "传感器=Generic / Unknown Sensor",
+            "反射率表达式=b1/10000.0"
+          ]
+        },
+        {
+          "n": 4,
+          "title": "四因子与温度",
+          "detail": "NDVI使用Red=3(B4)、NIR=8(B8A)；湿度/SI/IBI/NDSI按参考卡绑定。Landsat LST 用0.9/0.82/1.41，再30→10m Cubic Convolution并裁剪。",
+          "params": [
+            "LST Atmospheric Transmission=0.9",
+            "Upwelling Radiance=0.82",
+            "Downwelling Radiance=1.41",
+            "Resize Factor=3"
+          ]
+        },
+        {
+          "n": 5,
+          "title": "2%/98%归一化",
+          "detail": "按各数据自身直方图累计百分比第一次≥2%/≥98%的DN；Band Math用lt/ge/le/gt分段公式。阈值见参考卡，不能套用其他实验。",
+          "params": [
+            "直方图档数=256",
+            "档宽=(max-min)/255",
+            "阈值=首次累计≥2%/≥98%"
+          ]
+        },
+        {
+          "n": 6,
+          "title": "PCA与RSEI",
+          "detail": "四因子层叠顺序NDVI/湿度/NDSI/温度；mask-PCA用Import Data Range Min0 Max1且ALL bands匹配；PCA协方差、4输出、Floating Point。PC1载荷方向为生态差，因此RSEI=(0.968043-b1)/(0.968043+0.831596)，b1只绑PC Band1。",
+          "params": [
+            "PCA=Covariance Matrix",
+            "输出PC=4",
+            "RSEI=(0.968043-b1)/(0.968043+0.831596)"
+          ]
+        },
+        {
+          "n": 7,
+          "title": "背景与制图",
+          "detail": "另存为选mask-PCA，忽略值2；颜色表GREEN/WHITE并反转；GEO PDF选仅可见图层，路径不含~。",
+          "params": [
+            "背景忽略值=2",
+            "GEO PDF=仅可见图层"
+          ]
+        }
+      ],
+      "pitfalls": [
+        {
+          "symptom": "Mask Data Ignore Values替换已选mask，统计含389个异常像元",
+          "fix": "不要假定会叠加；PCA改用mask-PCA数据范围掩膜排除NaN。",
+          "source": "S02"
+        },
+        {
+          "symptom": "Band Math绑到整个4波段PCA文件",
+          "fix": "Spectral Subset→Clear→只选PC Band 1，确认1/4 Bands。",
+          "source": "S02"
+        },
+        {
+          "symptom": "导出PDF/TIFF没有注记",
+          "fix": "GEO PDF选仅可见图层；视图所有图层与TIFF实测不带注记。",
+          "source": "S02"
+        }
+      ],
+      "verification": {
+        "recompute": [],
+        "files_must_exist": [
+          "Experiment 2/7-生态指数计算结果/RSEI.dat",
+          "Experiment 2/7-生态指数计算结果/RSEI_背景处理.dat",
+          "Experiment 2/7-生态指数计算结果/RSEI_制图.pdf"
+        ],
+        "files_must_be_absent": [],
+        "notes": "S02记录RSEI有效区mean0.537910/median0.581318，背景==2共10350000；本卡不强制复算大数据。"
+      },
+      "caveats": [
+        "PC1方向必须由当前载荷判断，不得固定使用1-PC1公式。",
+        "归一化阈值来自本数据；参考网格与当前成果存在1行/1列差异。"
+      ],
+      "source_documents": [
+        "S02",
+        "S14"
+      ]
+    },
+    {
+      "id": "E03",
+      "experiment": "实验三",
+      "title": "Landsat 8 像元二分植被覆盖度",
+      "status": "VERIFIED_COMPLETE",
+      "aliases": [
+        "像元二分",
+        "植被覆盖度反演",
+        "Landsat 8 FVC",
+        "NDVI_soil",
+        "NDVI_veg",
+        "北京市区植被"
+      ],
+      "summary": "两景 Landsat 8 定标、镶嵌、FLAASH 后按五类掩膜的2%/98%阈值估算并截断FVC。",
+      "reference": "references/experiment-03-fvc.md",
+      "inputs": [
+        {
+          "name": "123032 MTL",
+          "path": "Experiment 3/0-原始数据/LC81230322013276LGN00/LC81230322013276LGN00_MTL.txt",
+          "notes": "S03"
+        },
+        {
+          "name": "123033 MTL",
+          "path": "Experiment 3/0-原始数据/LC81230332013276LGN00/LC81230332013276LGN00_MTL.txt",
+          "notes": "S03"
+        },
+        {
+          "name": "分类参考网格",
+          "path": "Experiment 3/0-原始数据/土地覆盖分类图/classimage.dat",
+          "notes": "5963×5988，用于NDVI网格对齐和五类掩膜；S03"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "FVC原值",
+          "path": "Experiment 3/6-参数文件与植被覆盖度估算/植被覆盖度.dat",
+          "notes": "含NaN/Inf；S03"
+        },
+        {
+          "name": "FVC截断结果",
+          "path": "Experiment 3/7-结果处理与制图/植被覆盖度_异常值处理.dat",
+          "notes": "有限输入clip到0/1，NaN保留；S03"
+        },
+        {
+          "name": "FVC专题图",
+          "path": "Experiment 3/7-结果处理与制图/植被覆盖度制图.pdf",
+          "notes": "GEO PDF；S03"
+        }
+      ],
+      "tools": [
+        "打开为",
+        "辐射定标",
+        "无缝镶嵌",
+        "FLAASH 大气校正",
+        "NDVI",
+        "波段运算",
+        "构建栅格掩膜",
+        "波段统计",
+        "GEO PDF"
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "打开与辐射定标",
+          "detail": "文件→打开为→Landsat→带有元数据的GeoTIFF；MultiSpectral，Radiance，缩放0.10，Float。5.7无输出存储顺序/应用FLAASH设置，默认BSQ。",
+          "params": [
+            "定标=Radiance",
+            "缩放=0.10",
+            "输出=Float"
+          ]
+        },
+        {
+          "n": 2,
+          "title": "镶嵌与矢量裁剪",
+          "detail": "两景rad无缝镶嵌，忽略0、不勾颜色校正、无接边线/羽化、最近邻；另存为+北京市区.shp空间裁剪和掩膜，不反转，忽略0。",
+          "params": [
+            "重采样=Nearest Neighbor",
+            "忽略值=0"
+          ]
+        },
+        {
+          "n": 3,
+          "title": "FLAASH",
+          "detail": "输入BIP镶嵌裁剪结果；Main时间2013-10-03 02:55:24 GMT；Sensor Multispectral、输入1、输出10000；高度705km、地面0.043km；Mid-Latitude Summer、Scaled ISAACS、CO2 390；Urban、Automatic Selection、40km。",
+          "params": [
+            "大气模型=Mid-Latitude Summer",
+            "多重散射=Scaled ISAACS",
+            "气溶胶=Urban",
+            "反演=Automatic Selection",
+            "能见度=40km"
+          ]
+        },
+        {
+          "n": 4,
+          "title": "NDVI与网格对齐",
+          "detail": "NDVI工具自动Red=Band4/NIR=Band5；(-1 > b1) < 1等价clip[-1,1]。再另存为→空间裁剪→使用栅格裁剪→classimage.dat，对齐5963×5988。",
+          "params": [
+            "NDVI clip=(-1 > b1) < 1",
+            "网格偏移=39行21列"
+          ]
+        },
+        {
+          "n": 5,
+          "title": "五类掩膜与阈值",
+          "detail": "构建栅格掩膜→Import Data Range，classimage Min=Max=k（林地1/耕地2/城市3/水体4/其他5）；波段统计逐类勾Histograms，取累计首次≥2%/≥98%的DN。",
+          "params": [
+            "类编码=1/2/3/4/5",
+            "阈值=本数据2%/98%"
+          ]
+        },
+        {
+          "n": 6,
+          "title": "参数与FVC",
+          "detail": "NDVI_soil/veg按参考卡五类系数生成；FVC=(b1-b2)/(b3-b2)，b1=对齐NDVI，b2=soil，b3=veg；再(0 > b1) < 1截断。",
+          "params": [
+            "FVC=(b1-b2)/(b3-b2)",
+            "截断=(0 > b1) < 1"
+          ]
+        },
+        {
+          "n": 7,
+          "title": "制图",
+          "detail": "GREEN/WHITE反转，高值深绿；GEO PDF仅可见图层，路径不含~。",
+          "params": [
+            "颜色=GREEN/WHITE反转",
+            "导出=仅可见图层"
+          ]
+        }
+      ],
+      "pitfalls": [
+        {
+          "symptom": "clip把NDVI的-1e34忽略值变成-1且输出丢失ignore",
+          "fix": "后续所有统计显式带掩膜，不把区外-1当真实NDVI。",
+          "source": "S03"
+        },
+        {
+          "symptom": "当前网格与老师classimage不一致",
+          "fix": "使用栅格裁剪到classimage，不手改hdr坐标。",
+          "source": "S03"
+        },
+        {
+          "symptom": "其他类直方图档宽不等于2/255",
+          "fix": "按当前mask内min/max计算(max-min)/255，并用float64复算。",
+          "source": "S03"
+        }
+      ],
+      "verification": {
+        "recompute": [],
+        "files_must_exist": [
+          "Experiment 3/6-参数文件与植被覆盖度估算/植被覆盖度.dat",
+          "Experiment 3/7-结果处理与制图/植被覆盖度_异常值处理.dat",
+          "Experiment 3/7-结果处理与制图/植被覆盖度制图.pdf"
+        ],
+        "files_must_be_absent": [],
+        "notes": "S03记录FVC有限值17766006，截断结果min0/max1/mean0.299886；大栅格不在本注册表强制复算。"
+      },
+      "caveats": [
+        "NDVI阈值必须使用本次五类掩膜重新统计，不能照搬教师或实验六阈值。",
+        "FVC原文件的Inf/NaN与水体/背景分母为0有关，解释时保留口径。"
+      ],
+      "source_documents": [
+        "S03",
+        "S14"
+      ]
+    },
+    {
+      "id": "E04",
+      "experiment": "实验四",
+      "title": "高光谱目标探测与 BandMax/SAM",
+      "status": "VERIFIED_COMPLETE",
+      "aliases": [
+        "目标探测",
+        "Target Detection Wizard",
+        "CEM",
+        "ACE",
+        "MTMF",
+        "BandMax",
+        "SAM目标识别"
+      ],
+      "summary": "NVIS ROI目标经MNF和CEM/ACE/MTMF检测并做三法联合，再以BandMax/SAM处理San Diego数据。",
+      "reference": "references/experiment-04-target-detection.md",
+      "inputs": [
+        {
+          "name": "NVIS高光谱",
+          "path": "Experiment 4/0-原始数据/1. 目标探测/nvis_sub1_hsi.img",
+          "notes": "241×896×384 int16 BIL，无地图坐标；S04"
+        },
+        {
+          "name": "目标ROI",
+          "path": "Experiment 4/0-原始数据/1. 目标探测/target1_sub1_roi.xml",
+          "notes": "26像元目标均值波谱；S04"
+        },
+        {
+          "name": "San Diego反射率",
+          "path": "Experiment 4/0-原始数据/2. Target Finding With SAM and BandMax/sandiego_reflectance.img",
+          "notes": "400×400×224 int16 BSQ；S04"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "三法联合判定",
+          "path": "Experiment 4/6-多算法联合判定_扩展/nvis_consensus_ge2.dat",
+          "notes": "(b1+b2+b3) ge 2，63像元；S04"
+        },
+        {
+          "name": "SAM分类",
+          "path": "Experiment 4/7-SAM目标探测_BandMax向导/sandiego_sam_sam_class",
+          "notes": "类别1为155像元；S04"
+        },
+        {
+          "name": "SAM规则图",
+          "path": "Experiment 4/7-SAM目标探测_BandMax向导/sandiego_sam_sam_rule",
+          "notes": "角度≤0.08为155像元；S04"
+        }
+      ],
+      "tools": [
+        "修改 RGB 波段",
+        "ROI 统计",
+        "目标检测向导",
+        "MNF",
+        "CEM",
+        "ACE",
+        "MTMF",
+        "波段运算",
+        "BandMax",
+        "SAM"
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "准备NVIS与目标波谱",
+          "detail": "RGB=Band54/34/14；打开target1_sub1_roi.xml，右键target 1→统计，ROI均值作为目标波谱。",
+          "params": [
+            "RGB=54/34/14",
+            "ROI像元=26"
+          ]
+        },
+        {
+          "n": 2,
+          "title": "目标检测向导输入与MNF",
+          "detail": "Step1设置Input/Output Root；Step2=None / Already Corrected；Step3 Import From ROI/EVF并Select All；Step4=No；Step5 Apply MNF=Yes，全波段全图噪声统计。",
+          "params": [
+            "Atmospheric Correction=None / Already Corrected",
+            "Non-Target=No",
+            "MNF=Yes"
+          ]
+        },
+        {
+          "n": 3,
+          "title": "CEM/ACE/MTMF",
+          "detail": "Step6勾CEM、ACE、MTMF；CEM阈值0.200得73像元，ACE 0.100得72；MTMF在MF Score高/Infeasibility低的右下框选45像元。",
+          "params": [
+            "CEM=0.200",
+            "ACE=0.100",
+            "MTMF=MF>0.25且Infeasibility<35"
+          ]
+        },
+        {
+          "n": 4,
+          "title": "过滤与导出",
+          "detail": "Step8 Clumping 3×3，Sieving Group Min=2、8邻域；Step9导出ROI；Step10统计。",
+          "params": [
+            "Clumping=3×3",
+            "Group Min=2",
+            "Neighbors=8"
+          ]
+        },
+        {
+          "n": 5,
+          "title": "三法联合",
+          "detail": "波段运算(b1+b2+b3) ge 2，分别绑定三种*_target单波段；numpy应得63个1。",
+          "params": [
+            "表达式=(b1+b2+b3) ge 2",
+            "期望1像元=63"
+          ]
+        },
+        {
+          "n": 6,
+          "title": "BandMax/SAM",
+          "detail": "光谱曲线空白时用1像元ROI；target_88_10与bg_243_143。BandMax阈值0.2775得32波段，背景拒绝Yes，SAM Maximum Angle 0.08。",
+          "params": [
+            "Band Significance=0.2775",
+            "Significant Bands=32",
+            "SAM Maximum Angle=0.08"
+          ]
+        }
+      ],
+      "pitfalls": [
+        {
+          "symptom": "手点ROI落在错误坐标",
+          "fix": "用课程格式ROI xml指定像元；移至框用88p, 10强制像元坐标。",
+          "source": "S04"
+        },
+        {
+          "symptom": "向导弹窗残留已删除ROI",
+          "fix": "由用户重启ENVI并只打开需要的ROI，清掉旧列表。",
+          "source": "S04"
+        },
+        {
+          "symptom": "移动向导输出时WinError 32或留下副本",
+          "fix": "先关闭文件/ENVI释放锁；dat/hdr/enp/roi成组只搬不删并校验。",
+          "source": "S04/S14"
+        }
+      ],
+      "verification": {
+        "recompute": [],
+        "files_must_exist": [
+          "Experiment 4/5-结果后处理_导出与统计报告/nvis_sub1_hsi_cem_target",
+          "Experiment 4/5-结果后处理_导出与统计报告/nvis_sub1_hsi_ace_target",
+          "Experiment 4/5-结果后处理_导出与统计报告/nvis_sub1_hsi_mtmf_target",
+          "Experiment 4/6-多算法联合判定_扩展/nvis_consensus_ge2.dat",
+          "Experiment 4/7-SAM目标探测_BandMax向导/sandiego_sam_sam_class",
+          "Experiment 4/7-SAM目标探测_BandMax向导/sandiego_sam_sam_rule"
+        ],
+        "files_must_be_absent": [],
+        "notes": "S04核验连通域CEM 4/65、ACE 3/68、MTMF 3/50；三法联合63；SAM 155。数据本身的负值/饱和不得误判为操作失败。"
+      },
+      "caveats": [
+        "MTMF结果与课程PDF不同但与视频一致，不得混用参考计数。",
+        "向导为英文classic面板；Next外观不可靠时以实际流程和输出复核。"
+      ],
+      "source_documents": [
+        "S04",
+        "S14"
+      ]
+    },
+    {
+      "id": "E05",
+      "experiment": "实验五",
+      "title": "专家规则决策树分类",
+      "status": "VERIFIED_COMPLETE",
+      "aliases": [
+        "决策树分类",
+        "Decision Tree",
+        "编辑决策树",
+        "Variable / File Pairings",
+        "分类区域.dat",
+        "专家规则分类"
+      ],
+      "summary": "导入11节点决策树，核对b1–b4映射并执行，numpy按原规则逐像元复算六类编码。",
+      "reference": "references/experiment-05-decision-tree.md",
+      "inputs": [
+        {
+          "name": "七波段分类区域",
+          "path": "Experiment 5/0-原始数据/第五章/分类区域.dat",
+          "notes": "547×473×7 float32 BSQ；S05"
+        },
+        {
+          "name": "决策树文本",
+          "path": "Experiment 5/0-原始数据/第五章/决策树.txt",
+          "notes": "GBK，5决策+6类，b5未被表达式使用；S05"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "决策树分类结果",
+          "path": "Experiment 5/4-执行决策树_分类计算/决策树分类结果.dat",
+          "notes": "547×473 uint8 ENVI Classification；S05"
+        },
+        {
+          "name": "分类统计",
+          "path": "Experiment 5/5-分类结果查看与统计/分类统计.txt",
+          "notes": "GBK/GB18030读取，ddof=1；S05"
+        },
+        {
+          "name": "分类专题图",
+          "path": "Experiment 5/6-结果制图与导出/决策树分类图.pdf",
+          "notes": "文件→GEO PDF视图截屏；S05"
+        }
+      ],
+      "tools": [
+        "编辑决策树",
+        "Variable / File Pairings",
+        "Execute",
+        "分类图像统计",
+        "注记",
+        "GEO PDF"
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "打开数据与决策树",
+          "detail": "文件→打开分类区域.dat；图像分类→决策树→编辑决策树，选择决策树.txt。",
+          "params": [
+            "输入=547×473×7",
+            "节点=11"
+          ]
+        },
+        {
+          "n": 2,
+          "title": "核对变量配对",
+          "detail": "ENVI Decision Tree→Options→Variable / File Pairings；b1–b4应对DN_1–DN_4。b5未用所以不显示，Hide即隐藏并生效。",
+          "params": [
+            "b1=DN_1",
+            "b2=DN_2",
+            "b3=DN_3",
+            "b4=DN_4"
+          ]
+        },
+        {
+          "n": 3,
+          "title": "执行",
+          "detail": "Options→Execute；Spatial Subset=Full Scene，输出到文件，指定决策树分类结果.dat。",
+          "params": [
+            "Spatial Subset=Full Scene",
+            "输出=文件"
+          ]
+        },
+        {
+          "n": 4,
+          "title": "统计",
+          "detail": "分类图像统计：Classification Input=分类结果，Statistics Input=分类区域.dat，全选7类，Basic Stats+Output to Screen+Text Report。",
+          "params": [
+            "类别=7",
+            "面积/像元=900m²",
+            "标准差ddof=1"
+          ]
+        },
+        {
+          "n": 5,
+          "title": "主窗口制图",
+          "detail": "主窗口重新打开分类结果并只勾它；注记→图例/比例尺/指北针。分类层导GEO PDF若报不支持矢量图层，改文件→GEO PDF视图截屏。",
+          "params": [
+            "比例尺=0–12000 Meters",
+            "回退=文件→GEO PDF"
+          ]
+        }
+      ],
+      "pitfalls": [
+        {
+          "symptom": "Variable / File Pairings默认不可见",
+          "fix": "Options中显示；只列实际引用变量，b5不列属正常。",
+          "source": "S05"
+        },
+        {
+          "symptom": "结果只在classic独立显示窗",
+          "fix": "主窗口文件→打开结果后再制图。",
+          "source": "S05"
+        },
+        {
+          "symptom": "导出视图为→GEO PDF对分类层报不支持矢量图层",
+          "fix": "改文件→GEO PDF；手填.tif会得到.tif.pdf。",
+          "source": "S05"
+        }
+      ],
+      "verification": {
+        "recompute": [
+          {
+            "name": "五条专家规则复算",
+            "inputs": {
+              "b1": {
+                "path": "Experiment 5/0-原始数据/第五章/分类区域.dat",
+                "band": 1
+              },
+              "b2": {
+                "path": "Experiment 5/0-原始数据/第五章/分类区域.dat",
+                "band": 2
+              },
+              "b3": {
+                "path": "Experiment 5/0-原始数据/第五章/分类区域.dat",
+                "band": 3
+              },
+              "b4": {
+                "path": "Experiment 5/0-原始数据/第五章/分类区域.dat",
+                "band": 4
+              }
+            },
+            "expr": "where((b1 == 0) & (b2 == 0) & (b3 == 0), 1, where(((float64(b4)-float64(b3))/(float64(b4)+float64(b3))) <= 0, 3, where((((((float64(b4)-float64(b3))/(float64(b4)+float64(b3))) >= 0.5) | (b3 < 45)) & (b1 < 90)), where(((float64(b4)-float64(b3))/(float64(b4)+float64(b3))) >= 0.55, 5, 4), where(b3 > 62, 6, 2))))",
+            "cast_float32": false,
+            "compare_to": "Experiment 5/4-执行决策树_分类计算/决策树分类结果.dat",
+            "nan_equal": true,
+            "expect": {
+              "max_abs_diff": 0.0,
+              "value_counts": [
+                {
+                  "value": 2,
+                  "count": 45017
+                },
+                {
+                  "value": 3,
+                  "count": 15037
+                },
+                {
+                  "value": 4,
+                  "count": 174176
+                },
+                {
+                  "value": 5,
+                  "count": 13452
+                },
+                {
+                  "value": 6,
+                  "count": 11049
+                }
+              ],
+              "min": 2,
+              "max": 6,
+              "mismatch_count": 0
+            },
+            "tolerance": 1e-06
+          }
+        ],
+        "files_must_exist": [
+          "Experiment 5/0-原始数据/第五章/决策树.txt",
+          "Experiment 5/4-执行决策树_分类计算/决策树分类结果.dat",
+          "Experiment 5/5-分类结果查看与统计/分类统计.txt",
+          "Experiment 5/6-结果制图与导出/决策树分类图.pdf"
+        ],
+        "files_must_be_absent": [],
+        "notes": "多波段input对象band为1-based；float64显式用于NDVI运算。S05记录f32/f64与ENVI均无差异；Background/class0均0像元。"
+      },
+      "caveats": [
+        "这是专家规则分类，不是监督训练；没有训练样本和精度评价。",
+        "分类统计txt用gb18030或errors=replace读取，面积千分位逗号先去除。"
+      ],
+      "source_documents": [
+        "S05"
+      ]
+    },
+    {
+      "id": "E06-1",
+      "experiment": "实验六 专题1",
+      "title": "二滩植被提取、FVC估算与分类",
+      "status": "VERIFIED_COMPLETE",
+      "aliases": [
+        "实验六专题1",
+        "植被提取与分析",
+        "二滩植被",
+        "最大似然分类",
+        "FVC分类",
+        "NDVI阈值统计"
+      ],
+      "summary": "研究区掩膜、NDVI、最大似然四类掩膜、2%/98%阈值、FVC截断与四段分类的完整链路。",
+      "reference": "references/experiment-06-topics.md",
+      "inputs": [
+        {
+          "name": "研究区六波段TM",
+          "path": "Experiment 6/专题1-植被提取与分析/0-原始数据/植被提取与分析/基础数据/研究区1999.11.23",
+          "notes": "956×922×6 int16 BIL，反射率缩放10000；S06"
+        },
+        {
+          "name": "四类训练ROI",
+          "path": "Experiment 6/专题1-植被提取与分析/0-原始数据/植被提取与分析/水体、林地、草地、其他掩膜/感兴趣区划分1999.xml",
+          "notes": "水体/林地/草地/其他；S06"
+        },
+        {
+          "name": "二滩边界",
+          "path": "Experiment 6/专题1-植被提取与分析/0-原始数据/植被提取与分析/二滩shap/二滩shape.shp",
+          "notes": "Import EVF使用；S06"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "研究区掩膜",
+          "path": "Experiment 6/专题1-植被提取与分析/2-研究区掩膜制作/研究区掩膜.dat",
+          "notes": "1=566720；S06"
+        },
+        {
+          "name": "NDVI",
+          "path": "Experiment 6/专题1-植被提取与分析/3-NDVI计算/NDVI.dat",
+          "notes": "0/0产生NaN；S06"
+        },
+        {
+          "name": "FVC截断",
+          "path": "Experiment 6/专题1-植被提取与分析/6-植被覆盖度估算与异常值处理/fvc去除异常值.dat",
+          "notes": "clip[0,1]；S06"
+        },
+        {
+          "name": "FVC分类",
+          "path": "Experiment 6/专题1-植被提取与分析/7-结果分类制图与统计/fvc分类.dat",
+          "notes": "uint16五类编码0–4；S06"
+        }
+      ],
+      "tools": [
+        "修改 RGB 波段",
+        "构建栅格掩膜",
+        "波段运算",
+        "最大似然法",
+        "波段统计",
+        "栅格密度分割",
+        "GEO PDF"
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "浏览与研究区掩膜",
+          "detail": "打开研究区1999.11.23，RGB依次单击5/4/3；构建栅格掩膜→Options→Import EVF→二滩shape.shp并关联当前影像。",
+          "params": [
+            "RGB=5/4/3",
+            "掩膜1像元=566720"
+          ]
+        },
+        {
+          "n": 2,
+          "title": "NDVI",
+          "detail": "波段运算(float(b4)-float(b3))/(float(b4)+float(b3))，b3/b4分别只绑Band3/Band4。",
+          "params": [
+            "表达式=(float(b4)-float(b3))/(float(b4)+float(b3))"
+          ]
+        },
+        {
+          "n": 3,
+          "title": "最大似然与四类掩膜",
+          "detail": "5.7主工具箱无神经网络，改最大似然法，输入六波段+4 ROI；全图分类后以(b1 eq k) and (b2 eq 1)与研究区掩膜相交，k=1/2/3/4。",
+          "params": [
+            "分类器=最大似然",
+            "k=水体1/林地2/草地3/其他4"
+          ]
+        },
+        {
+          "n": 4,
+          "title": "NDVI越界置0与阈值",
+          "detail": "(b1 lt -1)*0+(b1 gt 1)*0+(b1 ge -1 and b1 le 1)*b1；对林地/草地/其他掩膜做Histograms，取首次累计≥2%/≥98%DN；水体soil/veg=0/0。",
+          "params": [
+            "越界规则=>1置0而非0.8",
+            "阈值=本数据2%/98%"
+          ]
+        },
+        {
+          "n": 5,
+          "title": "soil/veg与FVC",
+          "detail": "soil系数林地0.373246/草地0.429878/其他0.108249/水体0；veg系数0.874649/0.818075/0.717443/0；FVC=(b2 ne 0.0)*(b1-b2)/(b3-b2)。",
+          "params": [
+            "FVC=(b2 ne 0.0)*(b1-b2)/(b3-b2)"
+          ]
+        },
+        {
+          "n": 6,
+          "title": "截断与分类",
+          "detail": "0.0>b1<1.0截断；栅格密度分割4段[0,0.3)/[0.3,0.5)/[0.5,0.75)/[0.75,1]，导出类别图像。",
+          "params": [
+            "类别1=0–0.3",
+            "类别2=0.3–0.5",
+            "类别3=0.5–0.75",
+            "类别4=0.75–1"
+          ]
+        },
+        {
+          "n": 7,
+          "title": "统计与制图",
+          "detail": "波段统计输入fvc分类.dat并选研究区掩膜；分类图像统计在本数据报空间尺寸不兼容，不强行使用。图例是快照；改hdr后需v2副本让ENVI重读。",
+          "params": [
+            "分类统计回退=波段统计",
+            "GEO PDF=文件→GEO PDF"
+          ]
+        }
+      ],
+      "pitfalls": [
+        {
+          "symptom": "最大似然没有Select Mask Band，区外也被分类",
+          "fix": "分类结果与研究区掩膜逐类相交。",
+          "source": "S06"
+        },
+        {
+          "symptom": "同名NDVI去除异常值规则混淆",
+          "fix": "本专题是>1→0；专题6是>1→0.8，输入与输出不可交换。",
+          "source": "S06/S12"
+        },
+        {
+          "symptom": "修改hdr后类名不刷新",
+          "fix": "关闭文件后使用新文件名副本；图例注记另改，因为它不会自动更新。",
+          "source": "S06"
+        },
+        {
+          "symptom": "分类图像统计报spatial size incompatible",
+          "fix": "按S06改波段统计+研究区掩膜，不编造ENVI内部原因。",
+          "source": "S06"
+        }
+      ],
+      "verification": {
+        "recompute": [
+          {
+            "name": "NDVI Band3/Band4复算",
+            "inputs": {
+              "b3": {
+                "path": "Experiment 6/专题1-植被提取与分析/0-原始数据/植被提取与分析/基础数据/研究区1999.11.23",
+                "band": 3
+              },
+              "b4": {
+                "path": "Experiment 6/专题1-植被提取与分析/0-原始数据/植被提取与分析/基础数据/研究区1999.11.23",
+                "band": 4
+              }
+            },
+            "expr": "(float32(b4)-float32(b3))/(float32(b4)+float32(b3))",
+            "cast_float32": true,
+            "compare_to": "Experiment 6/专题1-植被提取与分析/3-NDVI计算/NDVI.dat",
+            "nan_equal": true,
+            "expect": {
+              "max_abs_diff": 0.0,
+              "min": -0.35684648,
+              "max": 16.0,
+              "mismatch_count": 0
+            },
+            "tolerance": 1e-06
+          },
+          {
+            "name": "FVC像元二分复算",
+            "inputs": {
+              "b1": "Experiment 6/专题1-植被提取与分析/5-阈值统计_NDVIsoil与NDVIveg/NDVI去除异常值.dat",
+              "b2": "Experiment 6/专题1-植被提取与分析/5-阈值统计_NDVIsoil与NDVIveg/ndvisoil.dat",
+              "b3": "Experiment 6/专题1-植被提取与分析/5-阈值统计_NDVIsoil与NDVIveg/ndviveg.dat"
+            },
+            "expr": "(b2 != 0)*(b1-b2)/(b3-b2)",
+            "cast_float32": true,
+            "compare_to": "Experiment 6/专题1-植被提取与分析/6-植被覆盖度估算与异常值处理/fvc.dat",
+            "nan_equal": true,
+            "expect": {
+              "max_abs_diff": 0.0,
+              "min": -1.385416,
+              "max": 1.292308,
+              "mean": 0.631235,
+              "mismatch_count": 0
+            },
+            "tolerance": 1e-06
+          },
+          {
+            "name": "FVC截断复算",
+            "inputs": {
+              "b1": "Experiment 6/专题1-植被提取与分析/6-植被覆盖度估算与异常值处理/fvc.dat"
+            },
+            "expr": "clip(b1, 0, 1)",
+            "cast_float32": true,
+            "compare_to": "Experiment 6/专题1-植被提取与分析/6-植被覆盖度估算与异常值处理/fvc去除异常值.dat",
+            "nan_equal": true,
+            "expect": {
+              "max_abs_diff": 0.0,
+              "value_counts": [
+                {
+                  "value": 0.0,
+                  "count": 10671
+                },
+                {
+                  "value": 1.0,
+                  "count": 11379
+                }
+              ],
+              "min": 0.0,
+              "max": 1.0,
+              "mean": 0.634994,
+              "mismatch_count": 0
+            },
+            "tolerance": 1e-06
+          },
+          {
+            "name": "FVC四段分类复算",
+            "inputs": {
+              "b1": "Experiment 6/专题1-植被提取与分析/6-植被覆盖度估算与异常值处理/fvc去除异常值.dat"
+            },
+            "expr": "where(isfinite(b1), where(b1 < 0.3, 1, where(b1 < 0.5, 2, where(b1 < 0.75, 3, 4))), 0)",
+            "cast_float32": false,
+            "compare_to": "Experiment 6/专题1-植被提取与分析/7-结果分类制图与统计/fvc分类.dat",
+            "nan_equal": true,
+            "expect": {
+              "max_abs_diff": 0.0,
+              "value_counts": [
+                {
+                  "value": 0,
+                  "count": 330375
+                },
+                {
+                  "value": 1,
+                  "count": 49135
+                },
+                {
+                  "value": 2,
+                  "count": 86696
+                },
+                {
+                  "value": 3,
+                  "count": 221490
+                },
+                {
+                  "value": 4,
+                  "count": 193736
+                }
+              ],
+              "min": 0,
+              "max": 4,
+              "mismatch_count": 0
+            },
+            "tolerance": 1e-06
+          }
+        ],
+        "files_must_exist": [
+          "Experiment 6/专题1-植被提取与分析/2-研究区掩膜制作/研究区掩膜.dat",
+          "Experiment 6/专题1-植被提取与分析/3-NDVI计算/NDVI.dat",
+          "Experiment 6/专题1-植被提取与分析/6-植被覆盖度估算与异常值处理/fvc.dat",
+          "Experiment 6/专题1-植被提取与分析/6-植被覆盖度估算与异常值处理/fvc去除异常值.dat",
+          "Experiment 6/专题1-植被提取与分析/7-结果分类制图与统计/fvc分类.dat"
+        ],
+        "files_must_be_absent": [],
+        "notes": "input对象band为1-based；字符串path用于单波段。NDVI有限值566722、>1为1576、NaN314710；FVC NaN330375/有限551057；分类边界0.3→2、0.5→3、0.75→4，NaN→0。统计只计算有限值并单列NaN。"
+      },
+      "caveats": [
+        "教师神经网络参考只作对照，当前结果使用最大似然掩膜和自身阈值。",
+        "水体soil=0使FVC为NaN并进入Background，不解释为实测植被覆盖度0。"
+      ],
+      "source_documents": [
+        "S06",
+        "S12"
+      ]
+    },
+    {
+      "id": "E06-2",
+      "experiment": "实验六 专题2",
+      "title": "Landsat 8 地表温度反演与分级",
+      "status": "VERIFIED_COMPLETE",
+      "aliases": [
+        "实验六专题2",
+        "地表温度反演",
+        "Landsat LST",
+        "LST.dat",
+        "温度分级",
+        "LC81230322013276"
+      ],
+      "summary": "Landsat 8定标与FLAASH后用Landsat LST扩展和替代大气参数估算LST，并做五段分级。",
+      "reference": "references/experiment-06-topics.md",
+      "inputs": [
+        {
+          "name": "Landsat 8 MTL",
+          "path": "Experiment 6/专题2-地表温度反演/0-原始数据/1-Landsat8/LC81230322013276LGN00/LC81230322013276LGN00_MTL.txt",
+          "notes": "2013-10-03，UTM50N；S07"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "FLAASH反射率",
+          "path": "Experiment 6/专题2-地表温度反演/3-FLAASH大气校正/LC81230322013276_ref.dat",
+          "notes": "int16×10000；S07"
+        },
+        {
+          "name": "LST",
+          "path": "Experiment 6/专题2-地表温度反演/4-地表温度反演/LST.dat",
+          "notes": "float64单波段，含NaN；S07"
+        },
+        {
+          "name": "LST分类",
+          "path": "Experiment 6/专题2-地表温度反演/6-结果制图与导出/LST分类.dat",
+          "notes": "uint16六类含Background；S07"
+        },
+        {
+          "name": "LST专题图",
+          "path": "Experiment 6/专题2-地表温度反演/6-结果制图与导出/实验六_LST分类图.pdf",
+          "notes": "GEO PDF；S07"
+        }
+      ],
+      "tools": [
+        "打开为",
+        "辐射定标",
+        "FLAASH 大气校正",
+        "Landsat LST",
+        "波段统计",
+        "栅格密度分割",
+        "GEO PDF"
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "打开MTL并定标",
+          "detail": "文件→打开为→光学传感器→Landsat→带有元数据的GeoTIFF；MultiSpectral，Radiance，缩放0.10，Float。",
+          "params": [
+            "Radiance",
+            "缩放=0.10",
+            "Float"
+          ]
+        },
+        {
+          "n": 2,
+          "title": "FLAASH七页签",
+          "detail": "按参考卡逐页录入：2013-10-03 02:55:24.3GMT、705km、0.507km、Mid-Latitude Summer、DISORT、CO2 390、1130、Urban、Automatic Selection、40km；输出反射率与水汽。",
+          "params": [
+            "输出反射率缩放=10000",
+            "多重散射=DISORT",
+            "地面海拔=0.507km"
+          ]
+        },
+        {
+          "n": 3,
+          "title": "记录替代大气参数",
+          "detail": "NASA计算器本机连接超时；FLAASH水汽w=3.6359atm-cm，经源文档记录的经验式外推和单层近似得到τ=0.612、L↑=L↓=3.12。必须标替代估算。",
+          "params": [
+            "w=3.6359atm-cm",
+            "τ=0.612",
+            "L↑=3.12",
+            "L↓=3.12"
+          ]
+        },
+        {
+          "n": 4,
+          "title": "Landsat LST",
+          "detail": "输入MTL，Atmospheric Transmission=0.612、Upwelling=3.12、Downwelling=3.12，输出LST.dat。",
+          "params": [
+            "Atmospheric Transmission=0.612",
+            "Upwelling Radiance=3.12",
+            "Downwelling Radiance=3.12"
+          ]
+        },
+        {
+          "n": 5,
+          "title": "统计与分级",
+          "detail": "波段统计勾Histograms并导出；密度分割5段[-7,10)/[10,15)/[15,20)/[20,25)/[25,42]，蓝/绿/黄/橙/红。",
+          "params": [
+            "分段=-7/10/15/20/25/42",
+            "输出=uint16分类"
+          ]
+        },
+        {
+          "n": 6,
+          "title": "图例与GEO PDF",
+          "detail": "图例文字改中文和℃，比例尺0–200000m；文件→GEO PDF，路径不含~。",
+          "params": [
+            "图例=注记快照",
+            "比例尺=0–200000m"
+          ]
+        }
+      ],
+      "pitfalls": [
+        {
+          "symptom": "把抽样直方图极值当全图极值",
+          "fix": "numpy memmap读全图；全量min-6.449140/max41.644560，与抽样直方图范围分开记录。",
+          "source": "S07"
+        },
+        {
+          "symptom": "辐射定标hdr单位字符串引起输入缩放困惑",
+          "fix": "本流程数值已乘0.1，FLAASH输入缩放填1；按S07实测口径。",
+          "source": "S07"
+        }
+      ],
+      "verification": {
+        "recompute": [],
+        "files_must_exist": [
+          "Experiment 6/专题2-地表温度反演/3-FLAASH大气校正/LC81230322013276_ref.dat",
+          "Experiment 6/专题2-地表温度反演/4-地表温度反演/LST.dat",
+          "Experiment 6/专题2-地表温度反演/5-结果统计与分析/LST_统计.txt",
+          "Experiment 6/专题2-地表温度反演/6-结果制图与导出/LST分类.dat",
+          "Experiment 6/专题2-地表温度反演/6-结果制图与导出/实验六_LST分类图.pdf"
+        ],
+        "files_must_be_absent": [],
+        "notes": "S07全量有效40586637、NaN20812034，mean19.183750/std3.794515；本卡不复算491MB LST。"
+      },
+      "caveats": [
+        "⚠️三参数为替代估算且经验式外推到w>3；绝对温度不可当精确值，只可参考空间格局。",
+        "本专题无官方教程，流程含推断；不得宣称NASA计算器已使用。"
+      ],
+      "source_documents": [
+        "S07"
+      ]
+    },
+    {
+      "id": "E06-3",
+      "experiment": "实验六 专题3",
+      "title": "TM NDWI与Band5阈值水体提取",
+      "status": "VERIFIED_COMPLETE",
+      "aliases": [
+        "实验六专题3",
+        "水体提取",
+        "NDWI",
+        "TM5水体",
+        "20010304_12345",
+        "滨海河口水体"
+      ],
+      "summary": "五波段TM分别计算NDWI和Band5阈值掩膜，以TM5结果为最终并做方法对比与制图。",
+      "reference": "references/experiment-06-topics.md",
+      "inputs": [
+        {
+          "name": "五波段TM",
+          "path": "Experiment 6/专题3-水体提取/0-原始数据/水体提取/20010304_12345",
+          "notes": "1864×1499×5 uint8 BSQ，右缘全0为nodata；S08"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "NDWI",
+          "path": "Experiment 6/专题3-水体提取/2-水体指数计算/NDWI.dat",
+          "notes": "float32；S08"
+        },
+        {
+          "name": "TM5水体掩膜",
+          "path": "Experiment 6/专题3-水体提取/3-阈值分析与水体提取/TM5水体掩膜.dat",
+          "notes": "(b5<31)&(b5>0)；S08"
+        },
+        {
+          "name": "水体分类",
+          "path": "Experiment 6/专题3-水体提取/5-结果制图与导出/TM5水体分类.dat",
+          "notes": "uint16，值2为水体；S08"
+        },
+        {
+          "name": "水体专题图",
+          "path": "Experiment 6/专题3-水体提取/5-结果制图与导出/实验六_水体分类图.pdf",
+          "notes": "GEO PDF；S08"
+        }
+      ],
+      "tools": [
+        "修改 RGB 波段",
+        "波段运算",
+        "波段统计",
+        "栅格密度分割",
+        "GEO PDF"
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "打开并设真彩色",
+          "detail": "文件→打开无扩展名影像；修改RGB波段依次单击nn30/nn20/nn10，即Band3/2/1。",
+          "params": [
+            "RGB=3/2/1"
+          ]
+        },
+        {
+          "n": 2,
+          "title": "NDWI",
+          "detail": "(float(b2)-float(b4))/(float(b2)+float(b4))，b2/b4只绑Band2/Band4；nodata的0/0→NaN。",
+          "params": [
+            "NDWI=(b2-b4)/(b2+b4)"
+          ]
+        },
+        {
+          "n": 3,
+          "title": "直方图与两法掩膜",
+          "detail": "NDWI谷底阈值0.40作对照；Band5谷底DN31，最终TM5=(b1 lt 31) and (b1 gt 0)，必须排除0。",
+          "params": [
+            "NDWI对照=b1 gt 0.40",
+            "TM5最终=(b1 lt 31) and (b1 gt 0)"
+          ]
+        },
+        {
+          "n": 4,
+          "title": "方法对比",
+          "detail": "TM5应894449像元，NDWI应880930；交集871440，Jaccard96.40%。记录差异而非只报最终图。",
+          "params": [
+            "TM5=894449",
+            "NDWI=880930"
+          ]
+        },
+        {
+          "n": 5,
+          "title": "分类制图",
+          "detail": "密度分割2段默认[0–0]/[1–1]，绿非水体/蓝水体；导出分类后图例改中文，GEO PDF仅可见图层且路径不含~。",
+          "params": [
+            "分类值1=非水体",
+            "分类值2=水体",
+            "比例尺=0–40000m"
+          ]
+        }
+      ],
+      "pitfalls": [
+        {
+          "symptom": "TM5阈值把46082个nodata也选入",
+          "fix": "追加and(b1 gt 0)；不加会错得940531。",
+          "source": "S08"
+        },
+        {
+          "symptom": "多波段变量显示File:整文件",
+          "fix": "Spectral Subset只选目标Band，核对hdr变量映射。",
+          "source": "S08"
+        },
+        {
+          "symptom": "直接使用NDWI>0导致过选",
+          "fix": "本数据DN未定标，0阈值不适用；按直方图谷底0.40作对照。",
+          "source": "S08"
+        }
+      ],
+      "verification": {
+        "recompute": [
+          {
+            "name": "NDWI Band2/Band4复算",
+            "inputs": {
+              "b2": {
+                "path": "Experiment 6/专题3-水体提取/0-原始数据/水体提取/20010304_12345",
+                "band": 2
+              },
+              "b4": {
+                "path": "Experiment 6/专题3-水体提取/0-原始数据/水体提取/20010304_12345",
+                "band": 4
+              }
+            },
+            "expr": "(float32(b2)-float32(b4))/(float32(b2)+float32(b4))",
+            "cast_float32": true,
+            "compare_to": "Experiment 6/专题3-水体提取/2-水体指数计算/NDWI.dat",
+            "nan_equal": true,
+            "expect": {
+              "max_abs_diff": 0.0,
+              "min": -0.269461065530777,
+              "max": 0.7142857313156128,
+              "mean": 0.2632513642311096,
+              "mismatch_count": 0
+            },
+            "tolerance": 1e-07
+          },
+          {
+            "name": "TM5水体掩膜复算",
+            "inputs": {
+              "b5": {
+                "path": "Experiment 6/专题3-水体提取/0-原始数据/水体提取/20010304_12345",
+                "band": 5
+              }
+            },
+            "expr": "((b5 < 31) & (b5 > 0)).astype(float32)",
+            "cast_float32": true,
+            "compare_to": "Experiment 6/专题3-水体提取/3-阈值分析与水体提取/TM5水体掩膜.dat",
+            "nan_equal": true,
+            "expect": {
+              "max_abs_diff": 0.0,
+              "value_counts": [
+                {
+                  "value": 1.0,
+                  "count": 894449
+                },
+                {
+                  "value": 0.0,
+                  "count": 1899687
+                }
+              ],
+              "min": 0.0,
+              "max": 1.0,
+              "mismatch_count": 0
+            },
+            "tolerance": 1e-06
+          }
+        ],
+        "files_must_exist": [
+          "Experiment 6/专题3-水体提取/2-水体指数计算/NDWI.dat",
+          "Experiment 6/专题3-水体提取/3-阈值分析与水体提取/TM5水体掩膜.dat",
+          "Experiment 6/专题3-水体提取/5-结果制图与导出/TM5水体分类.dat",
+          "Experiment 6/专题3-水体提取/5-结果制图与导出/实验六_水体分类图.pdf"
+        ],
+        "files_must_be_absent": [],
+        "notes": "input对象band为1-based。NDWI容差1e-7覆盖S08记录2.96e-8；NaN=46082。TM5掩膜逐像元maxdiff0，0/1计数覆盖全图2794136。"
+      },
+      "caveats": [
+        "波段物理顺序为S08强证据判读，跨数据必须重新确认。",
+        "阈值31和0.40是此景直方图/目视结果，不是通用水体阈值。"
+      ],
+      "source_documents": [
+        "S08"
+      ]
+    },
+    {
+      "id": "E06-4",
+      "experiment": "实验六 专题4",
+      "title": "QuickBird 亮度阈值阴影检测",
+      "status": "VERIFIED_COMPLETE",
+      "aliases": [
+        "实验六专题4",
+        "阴影检测",
+        "QuickBird",
+        "QB.tif",
+        "亮度阈值",
+        "阴影掩膜_250"
+      ],
+      "summary": "QuickBird可见光平均亮度以250为主阈值提取初步阴影，220与去植被规则作对照。",
+      "reference": "references/experiment-06-topics.md",
+      "inputs": [
+        {
+          "name": "QuickBird四波段",
+          "path": "Experiment 6/专题4-阴影检测/0-原始数据/阴影检测数据-QuickBird/QB.tif",
+          "notes": "1021×1021×4 uint16，2m，Arbitrary(Map Based)；S09"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "亮度",
+          "path": "Experiment 6/专题4-阴影检测/2-阴影特征分析与亮度计算/亮度.dat",
+          "notes": "float32可见光均值；S09"
+        },
+        {
+          "name": "主阴影掩膜",
+          "path": "Experiment 6/专题4-阴影检测/3-阈值选取与阴影提取/阴影掩膜_250.dat",
+          "notes": "150743像元；S09"
+        },
+        {
+          "name": "阴影分类",
+          "path": "Experiment 6/专题4-阴影检测/5-结果制图与导出/阴影分类_250.dat",
+          "notes": "uint16；S09"
+        },
+        {
+          "name": "视图导出TIFF",
+          "path": "Experiment 6/专题4-阴影检测/5-结果制图与导出/阴影分类_250_视图导出.tif",
+          "notes": "无注记且有白边；S09"
+        }
+      ],
+      "tools": [
+        "修改 RGB 波段",
+        "波段运算",
+        "波段统计",
+        "栅格密度分割",
+        "导出视图为图像文件"
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "打开并设RGB",
+          "detail": "打开QB.tif，修改RGB依次单击Band3/Band2/Band1。",
+          "params": [
+            "RGB=3/2/1"
+          ]
+        },
+        {
+          "n": 2,
+          "title": "计算亮度",
+          "detail": "(float(b1)+float(b2)+float(b3))/3.0，三个变量分别只绑Band1/2/3；输出路径用选择按钮。",
+          "params": [
+            "亮度=(B+G+R)/3",
+            "输出路径=选择按钮"
+          ]
+        },
+        {
+          "n": 3,
+          "title": "阈值与对照",
+          "detail": "直方图单峰无谷，主阈值250为直方图+目视经验；(b1 lt 250)为主，220为对照；(b1 lt 250) and (b2 lt 1.2*b1)为去植被对照，b2只绑Band4。",
+          "params": [
+            "主阈值=250",
+            "对照阈值=220",
+            "NIR系数=1.2"
+          ]
+        },
+        {
+          "n": 4,
+          "title": "统计",
+          "detail": "主掩膜1=150743，占14.46%，0.603km²；220为57016；去植被为67631。暗屋顶/道路/植被仍可能混入。",
+          "params": [
+            "主结果=150743",
+            "面积=0.603km²"
+          ]
+        },
+        {
+          "n": 5,
+          "title": "制图与导出回退",
+          "detail": "密度分割2段黄非阴影/红阴影。Arbitrary投影下GEO PDF报SPATIALREF_OVERRIDE错误，最终用整屏截图；视图TIFF可成功但无注记。",
+          "params": [
+            "GEO PDF=不可用",
+            "回退=整屏截图"
+          ]
+        }
+      ],
+      "pitfalls": [
+        {
+          "symptom": "手填Band Math输出路径后没有文件",
+          "fix": "用选择按钮选完整路径，随后os.path.exists核验，不把确定按钮当成功证据。",
+          "source": "S09"
+        },
+        {
+          "symptom": "float32/float64在NIR=1.2×亮度边界差5像元",
+          "fix": "按ENVI float32口径复算并披露边界；本卡不混用浮点精度。",
+          "source": "S09"
+        },
+        {
+          "symptom": "GEO PDF报SPATIALREF_OVERRIDE 必须是一个有效的空间参考对象。",
+          "fix": "数据为Arbitrary(Map Based)，停止GEO PDF重试，改整屏截图；不要伪造投影。",
+          "source": "S09"
+        }
+      ],
+      "verification": {
+        "recompute": [],
+        "files_must_exist": [
+          "Experiment 6/专题4-阴影检测/2-阴影特征分析与亮度计算/亮度.dat",
+          "Experiment 6/专题4-阴影检测/3-阈值选取与阴影提取/阴影掩膜_250.dat",
+          "Experiment 6/专题4-阴影检测/3-阈值选取与阴影提取/阴影掩膜_220.dat",
+          "Experiment 6/专题4-阴影检测/3-阈值选取与阴影提取/阴影掩膜_250_去植被.dat",
+          "Experiment 6/专题4-阴影检测/5-结果制图与导出/阴影分类_250.dat",
+          "Experiment 6/专题4-阴影检测/5-结果制图与导出/阴影分类_250_视图导出.tif"
+        ],
+        "files_must_be_absent": [],
+        "notes": "S09 numpy核验主掩膜/对照mismatch0；亮度maxabsdiff2.03e-5为float32舍入。本注册表不强制复算GeoTIFF。"
+      },
+      "caveats": [
+        "方法为无教程条件下的自定初步检测，250不是物理通用阈值。",
+        "不得把暗地物全称为真实阴影；GEO PDF缺失不是遗漏而是投影限制。"
+      ],
+      "source_documents": [
+        "S09"
+      ]
+    },
+    {
+      "id": "E06-5",
+      "experiment": "实验六 专题5",
+      "title": "MODIS气溶胶扩展验证与缺数阻断",
+      "status": "VERIFIED_PARTIAL",
+      "aliases": [
+        "实验六专题5",
+        "气溶胶反演",
+        "MOD021KM",
+        "modis_cloud",
+        "modis_Aerosol_inversion",
+        "MOD03",
+        "AOD数据缺失"
+      ],
+      "summary": "MOD03可读、两个老扩展可加载，但缺22波段MOD021KM本体，云掩膜与AOD反演均未产出。",
+      "reference": "references/experiment-06-topics.md",
+      "inputs": [
+        {
+          "name": "MOD03几何定位",
+          "path": "Experiment 6/专题5-气溶胶反演/0-原始数据/气溶胶反演/data/MOD03.A2016036.0405.005.2016036113450.hdf",
+          "notes": "HDF4，1354×2030，选4个角度SDS；S10/S11"
+        },
+        {
+          "name": "Quality替代输入记录",
+          "path": "Experiment 6/专题5-气溶胶反演/0-原始数据/气溶胶反演/data/MOD021KM.A2016036.0405.005.2016036134251_Quality.dat",
+          "notes": "int16仅0/2，含义未知；不是云检测新结果；S10/S11"
+        },
+        {
+          "name": "查找表",
+          "path": "Experiment 6/专题5-气溶胶反演/0-原始数据/气溶胶反演/Extensions/扩展工具和查找表/LUT（查找表）/lut.txt",
+          "notes": "1944行×7列，物理含义未完全确定；S10/S11"
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "打开为科学格式HDF4",
+        "科学数据集浏览器",
+        "modis_cloud",
+        "modis_Aerosol_inversion",
+        "波段运算"
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "以HDF4打开MOD03",
+          "detail": "文件→打开为→科学格式→HDF4；科学数据集浏览器选SolarZenith/SolarAzimuth/SensorAzimuth/SensorZenith，不选带/的Land/SeaMask。",
+          "params": [
+            "栅格=1354×2030×4",
+            "Land/SeaMask=不选"
+          ]
+        },
+        {
+          "n": 2,
+          "title": "用户级加载扩展",
+          "detail": "将两个.sav放C:\\Users\\rog\\.idl\\envi\\extensions5_7\\后由用户重启ENVI；工具箱扩展工具出现modis_cloud和modis_Aerosol_inversion只证明可加载。",
+          "params": [
+            "扩展目录=用户级extensions5_7",
+            "安装目录=不修改"
+          ]
+        },
+        {
+          "n": 3,
+          "title": "记录云掩膜失败",
+          "detail": "modis_cloud误用4波段MOD03会报Attempt to subscript DATA with <LONG ( 21)> is out of range；需要22波段MOD021KM，未生成云检测结果。",
+          "params": [
+            "所需波段=22",
+            "实际输出=无"
+          ]
+        },
+        {
+          "n": 4,
+          "title": "记录反演失败并阻断",
+          "detail": "modis_Aerosol_inversion在Quality+MOD03+lut替代输入上到Band Math后连续越界/MPTR未定义；Cancel退出，无AOD结果。只有补齐指定MOD021KM.hdf后才重新评估。",
+          "params": [
+            "Band Math=0.01 lt b1 and b1 lt 0.15",
+            "结果=未生成",
+            "verdict=PARTIAL或BLOCKED"
+          ]
+        }
+      ],
+      "pitfalls": [
+        {
+          "symptom": "直接打开MOD03报不支持的MODIS产品",
+          "fix": "按报错提示走文件→打开为→科学格式→HDF4。",
+          "source": "S10/S11"
+        },
+        {
+          "symptom": "Land/SeaMask导致无效数据集名称",
+          "fix": "本流程不选名称含/的该SDS；不要改原始HDF。",
+          "source": "S10/S11"
+        },
+        {
+          "symptom": "把79MB hdf_001.enp当22波段原始数据",
+          "fix": "它只是IVPF金字塔缓存；必须取得真正MOD021KM*.hdf。",
+          "source": "S10/S11"
+        }
+      ],
+      "verification": {
+        "recompute": [],
+        "files_must_exist": [
+          "Experiment 6/专题5-气溶胶反演/0-原始数据/气溶胶反演/data/MOD03.A2016036.0405.005.2016036113450.hdf",
+          "Experiment 6/专题5-气溶胶反演/0-原始数据/气溶胶反演/data/MOD021KM.A2016036.0405.005.2016036134251_Quality.dat",
+          "Experiment 6/专题5-气溶胶反演/0-原始数据/气溶胶反演/data/MOD021KM.A2016036.0405.005.2016036134251.hdf_001.enp",
+          "Experiment 6/专题5-气溶胶反演/0-原始数据/气溶胶反演/Extensions/扩展工具和查找表/LUT（查找表）/lut.txt"
+        ],
+        "files_must_be_absent": [
+          {
+            "glob": "Experiment 6/专题5-气溶胶反演/0-原始数据/气溶胶反演/data/MOD021KM*.hdf",
+            "reason": "zip缺MOD021KM 22波段本体，只有.enp金字塔"
+          },
+          {
+            "glob": "Experiment 6/专题5-气溶胶反演/3-气溶胶反演/气溶胶反演结果.dat",
+            "reason": "源记录明确无结果文件；不得声称完成AOD反演"
+          }
+        ],
+        "notes": "所有存在/缺失检查通过只能给PARTIAL，证明已核实边界而非反演成功。Quality的0/2含义⚠️未知；查找表物理含义⚠️未完全确定。 当前 files_must_be_absent 的 MOD021KM/气溶胶结果 glob 只对缺数现状成立；补齐数据后须先退役 absent 项并新增 recompute，再重跑 verify。"
+      },
+      "caveats": [
+        "不得声称已有云掩膜、气溶胶AOD、结果统计或专题图。",
+        "补数目标文件名MOD021KM.A2016036.0405.005.2016036134251.hdf来自S10/S11；获得后仍需重新验证扩展输入与输出。",
+        "补齐 MOD021KM*.hdf 后：先在本 recipe 退役 files_must_be_absent 的 MOD021KM glob 并新增对应 recompute spec，再重新 verify；否则该 glob 命中会把当前 PARTIAL 翻成 FAIL（此条为 2026-12-29 oracle MAJOR-3 修复）。同一 registry 编辑里把 status 从 VERIFIED_PARTIAL 改为 VERIFIED_COMPLETE，并更新 test_e06_5_partial_and_modis_data_gap。"
+      ],
+      "source_documents": [
+        "S10",
+        "S11",
+        "S14"
+      ]
+    },
+    {
+      "id": "E06-6",
+      "experiment": "实验六 专题6",
+      "title": "NDVI去除异常值（大于1置0.8）",
+      "status": "VERIFIED_COMPLETE",
+      "aliases": [
+        "实验六专题6",
+        "NDVI去除异常值",
+        "NDVI19991123",
+        "gt1为0.8",
+        "NDVI异常值0.8",
+        "ndvi去除异常值.rar"
+      ],
+      "summary": "按参考HDR原表达式将NDVI<-1置0、>1置0.8、[-1,1]保持，并与参考逐像元复算。",
+      "reference": "references/experiment-06-topics.md",
+      "inputs": [
+        {
+          "name": "NDVI19991123",
+          "path": "Experiment 6/专题1-植被提取与分析/0-原始数据/植被提取与分析/fvc计算/NDVI19991123",
+          "notes": "956×922 float32，无NaN，max16；不要用专题1新算NDVI.dat；S12"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "NDVI去除异常值_gt1为0.8",
+          "path": "Experiment 6/专题6-NDVI去除异常值/2-波段运算去除异常值/NDVI去除异常值_gt1为0.8.dat",
+          "notes": "与rar参考逐像元0差；S12"
+        }
+      ],
+      "tools": [
+        "快速统计",
+        "波段运算",
+        "numpy"
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "打开正确输入并统计",
+          "detail": "文件→打开所有文件选择NDVI19991123；快速统计应见min-0.356846/max16/mean0.412162。",
+          "params": [
+            "输入NaN=0",
+            "输入>1=1576"
+          ]
+        },
+        {
+          "n": 2,
+          "title": "执行参考表达式",
+          "detail": "波段运算(b1 lt (-1))*0+(b1 ge (-1) and b1 le 1)*b1+(b1 gt 1)*0.8；b1绑单波段NDVI19991123；输出路径用选择按钮。",
+          "params": [
+            "小于-1=0",
+            "大于1=0.8",
+            "其余=保持"
+          ]
+        },
+        {
+          "n": 3,
+          "title": "numpy对参考",
+          "detail": "输出应与专题6原始参考NDVI去除异常值逐像元一致；==0.8为1732，NaN0，min-0.35684648/max1/mean0.41142198。",
+          "params": [
+            "max_abs_diff=0",
+            "0.8计数=1732"
+          ]
+        }
+      ],
+      "pitfalls": [
+        {
+          "symptom": "误用专题1的3-NDVI计算/NDVI.dat导致314710个NaN",
+          "fix": "本专题只用fvc计算目录中的NDVI19991123。",
+          "source": "S12"
+        },
+        {
+          "symptom": "把本规则写成>1置0或clip到1",
+          "fix": "按参考HDR原式>1置0.8；两套口径不可混用。",
+          "source": "S12"
+        }
+      ],
+      "verification": {
+        "recompute": [
+          {
+            "name": "NDVI三段规则复算",
+            "inputs": {
+              "b1": "Experiment 6/专题1-植被提取与分析/0-原始数据/植被提取与分析/fvc计算/NDVI19991123"
+            },
+            "expr": "where(b1 < -1, 0, where(b1 > 1, 0.8, b1))",
+            "cast_float32": true,
+            "compare_to": "Experiment 6/专题6-NDVI去除异常值/2-波段运算去除异常值/NDVI去除异常值_gt1为0.8.dat",
+            "nan_equal": true,
+            "expect": {
+              "max_abs_diff": 0.0,
+              "value_counts": [
+                {
+                  "value": 0.8,
+                  "count": 1732
+                }
+              ],
+              "min": -0.35684648,
+              "max": 1.0,
+              "mean": 0.41142198,
+              "mismatch_count": 0
+            },
+            "tolerance": 1e-06
+          }
+        ],
+        "files_must_exist": [
+          "Experiment 6/专题1-植被提取与分析/0-原始数据/植被提取与分析/fvc计算/NDVI19991123",
+          "Experiment 6/专题6-NDVI去除异常值/0-原始数据/ndvi去除异常值/NDVI去除异常值",
+          "Experiment 6/专题6-NDVI去除异常值/2-波段运算去除异常值/NDVI去除异常值_gt1为0.8.dat"
+        ],
+        "files_must_be_absent": [],
+        "notes": "有限统计与value_counts均以输出为对象；tolerance1e-6用于统计值舍入，逐像元maxdiff必须0。源HDR继承的辐射/FLAASH元数据不是本计算再次定标的证据。 注意：value_counts 0.8=1732 = 1576 个 >1 像元被置 0.8 + 156 个原生 float32 恰为 0.8 的像元（=1732−1576，推算）；>1 计数 1576 见 S12。"
+      },
+      "caveats": [
+        "这是参考规则复现，不把0.8解释为新的物理普适上限。",
+        "专题1的>1置0规则和本规则服务不同产物，禁止互换。"
+      ],
+      "source_documents": [
+        "S12",
+        "S06"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "pytest_rc": 0,
+  "pytest_tail": "86 passed in 11.87s",
+  "ruff_check_rc": 0,
+  "ruff_format_rc": 0,
+  "verify": {
+    "E01": {
+      "rc": 0,
+      "verdict": "PASS",
+      "scope": "full",
+      "data_checked": true,
+      "recompute_count": 0,
+      "checks": 4,
+      "fails": []
+    },
+    "E02": {
+      "rc": 0,
+      "verdict": "PASS",
+      "scope": "full",
+      "data_checked": true,
+      "recompute_count": 0,
+      "checks": 5,
+      "fails": []
+    },
+    "E03": {
+      "rc": 0,
+      "verdict": "PASS",
+      "scope": "full",
+      "data_checked": true,
+      "recompute_count": 0,
+      "checks": 5,
+      "fails": []
+    },
+    "E04": {
+      "rc": 0,
+      "verdict": "PASS",
+      "scope": "full",
+      "data_checked": true,
+      "recompute_count": 0,
+      "checks": 8,
+      "fails": []
+    },
+    "E05": {
+      "rc": 0,
+      "verdict": "PASS",
+      "scope": "full",
+      "data_checked": true,
+      "recompute_count": 1,
+      "checks": 6,
+      "fails": []
+    },
+    "E06-1": {
+      "rc": 0,
+      "verdict": "PASS",
+      "scope": "full",
+      "data_checked": true,
+      "recompute_count": 4,
+      "checks": 11,
+      "fails": []
+    },
+    "E06-2": {
+      "rc": 0,
+      "verdict": "PASS",
+      "scope": "full",
+      "data_checked": true,
+      "recompute_count": 0,
+      "checks": 6,
+      "fails": []
+    },
+    "E06-3": {
+      "rc": 0,
+      "verdict": "PASS",
+      "scope": "full",
+      "data_checked": true,
+      "recompute_count": 2,
+      "checks": 7,
+      "fails": []
+    },
+    "E06-4": {
+      "rc": 0,
+      "verdict": "PASS",
+      "scope": "full",
+      "data_checked": true,
+      "recompute_count": 0,
+      "checks": 7,
+      "fails": []
+    },
+    "E06-5": {
+      "rc": 0,
+      "verdict": "PARTIAL",
+      "scope": "full",
+      "data_checked": true,
+      "recompute_count": 0,
+      "checks": 9,
+      "fails": []
+    },
+    "E06-6": {
+      "rc": 0,
+      "verdict": "PASS",
+      "scope": "full",
+      "data_checked": true,
+      "recompute_count": 1,
+      "checks": 6,
+      "fails": []
+    }
+  },
+  "handoff": {
+    "init_rc": 0,
+    "resume_rc": 0,
+    "verify_rc": 0,
+    "resume_receipt": "当前阶段: INTAKE_CONTRACT (1/10) | 模式: DRAFT\n漂移: 无\n下一步唯一动作: 执行当前阶段工作备齐产物后 advance\n禁越闸门: 模式/模板/规矩锁定门(强制); 十阶段全强制禁跳级/n/a\n必需产物: intake_record"
+  }
+}

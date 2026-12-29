@@ -1,0 +1,54 @@
+{
+  "id": "E06-4",
+  "verdict": "PASS",
+  "mode": "data",
+  "verification_scope": "full",
+  "data_checked": true,
+  "data_verdict": "PASS",
+  "recompute_count": 0,
+  "checks": [
+    {
+      "name": "source:S09",
+      "status": "PASS",
+      "detail": "sha256=a2da301528c219bd69bcbf8154759f08df60cd136d428e80b5ebffe839d381d2",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 6/专题4-阴影检测/2-阴影特征分析与亮度计算/亮度.dat",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 6/专题4-阴影检测/3-阈值选取与阴影提取/阴影掩膜_250.dat",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 6/专题4-阴影检测/3-阈值选取与阴影提取/阴影掩膜_220.dat",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 6/专题4-阴影检测/3-阈值选取与阴影提取/阴影掩膜_250_去植被.dat",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 6/专题4-阴影检测/5-结果制图与导出/阴影分类_250.dat",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    },
+    {
+      "name": "exists:Experiment 6/专题4-阴影检测/5-结果制图与导出/阴影分类_250_视图导出.tif",
+      "status": "PASS",
+      "detail": "matches=1",
+      "metrics": {}
+    }
+  ],
+  "unresolved": []
+}

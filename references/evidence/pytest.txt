@@ -1,0 +1,9 @@
+CMD: C:\Users\rog\AppData\Local\Programs\Python\Python312\python.exe -m pytest -q
+RC: 0
+--- STDOUT ---
+........................................................................ [ 83%]
+..............                                                           [100%]
+86 passed in 11.87s
+
+--- STDERR ---
+
