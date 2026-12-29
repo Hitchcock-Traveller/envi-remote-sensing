@@ -1,0 +1,2 @@
+$ python scripts/envi_cli.py verify --id E06-5 --json
+# exit code: 0

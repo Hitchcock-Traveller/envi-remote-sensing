@@ -10,11 +10,24 @@ ENVI 5.7 遥感实习任务的 Router + Methodology 内容包。它把中文任�
 - 本机实测记录（单元/集成/E2E、CLI 输出、边界哈希）见 `references/verification-log.md` 与 `references/evidence/`。
 - 报告正文与 DOCX 由 `geo-practicum-report` 负责，本技能只交接验证证据。
 
+## 成果展示
+
+- 总览：**[`SHOWCASE.md`](SHOWCASE.md)** —— 11 份 `verify` 实跑结果表、3 个可点样例、交接冒烟、复现命令与诚实边界。
+- 实跑样例目录：**[`examples/`](examples/README.md)**
+  - `examples/e06-6-ndvi-outlier/`：`route` → `plan` → `verify`（PASS，逐像元 max_abs_diff 0，==0.8=1732）
+  - `examples/e06-1-fvc/`：NDVI/FVC/clip/四段分类 4 项复算（PASS）
+  - `examples/e06-5-data-gap/`：缺 MOD021KM 的 PARTIAL 诚实性示例
+- 全部 11 份原始 verify 输出：`references/evidence/verify_E*.json`（汇总 `summary.json`）。
+
+> 边界说明：6 个实验与 11 份课程报告在 skill 之前完成（由 Hitchcock 在 ENVI 5.7 操作、geo-practicum-report 成稿），本 skill 不声称“做”了那些报告；它产出的是操作卡、可重跑的验证证据和报告交接入口。
+
 ## 文件入口
 
 | 文件 | 用途 |
 |---|---|
 | `SKILL.md` | 探测、路由、执行、验证、交接和输出流程 |
+| `SHOWCASE.md` | 成果展示：11 份 verify 实测表 + 3 个样例 + 交接冒烟 |
+| `examples/` | 实跑样例（E06-6 / E06-1 / E06-5 的 route/plan/verify 输出） |
 | `references/envi-recipes.v1.json` | 11 recipes、14 来源哈希、输入输出和复算契约 |
 | `references/experiment-*.md` | 分实验操作卡 |
 | `references/envi57-mechanics-and-pitfalls.md` | 跨实验 ENVI 5.7 机制与故障 |
